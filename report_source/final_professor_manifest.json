@@ -1,6 +1,6 @@
 {
   "authority": "report_source/final_professor_edited.docx",
-  "sha256": "2d63eae45d810920a09b57ecf71e27bf7cee6d882f7e8fae20a65a104cf1e9ab",
+  "sha256": "ed42d7ba68bc6f112acd265bbb0a233899fdd7589adf277c0ea7f4b7f075e3fa",
   "original_filename": "PBL통합_5조_교수님용_핵심보고서_2페이지.docx",
   "references": 12,
   "reference_links": [
@@ -55,6 +55,6 @@
   ],
   "policy": "실험 결과와 FHWA·NCHRP 교통 분석 지침을 대조해 실제 업무·도출 가능한 시사점·추가 산출지표·미검증 한계를 구분했다.",
   "pdf_pages": 3,
-  "pdf_rendering": "교통 분야 적용 지침과 실험 결과를 연결한 최종 Word PDF 시각 검수",
-  "pdf_sha256": "9f30d5d3f3843eb9b795bfe59fece9c419a00db6956c170dd78817c658c188bd"
+  "pdf_rendering": "교통 활용 해석을 관련 본문 전체에 맞추고 특성 가공·미수행 검증 범위를 구분한 Word PDF 시각 검수",
+  "pdf_sha256": "9a5015550626a5b2116a813a413d89d341202d7fc7f5f7237d06409216bb06f5"
 }
