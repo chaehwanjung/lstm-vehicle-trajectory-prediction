@@ -1,6 +1,12 @@
-# 완료 결과와 재현 안내
+# 최종 통합 분석 코드 실행 안내
 
-과제② 노트북의 기본 단계는 report다. 저장 출력 검토에는 전체 재실행이 필요 없다. 원본 데이터와 Drive 결과 폴더는 별도로 필요하다. 기존 시험 자료를 개방한 뒤 screen/refine으로 돌아가 같은 시험 점수로 최적화하지 않는다.
+과제② 최종 파일은 `notebooks/04_csp_lstm_final_integrated.ipynb` 하나다. 전처리·후보 탐색·학습·평가 함수가 모두 포함돼 다른 노트북이나 별도 Python 파일을 불러오지 않는다.
+
+- review: 기본 모드. 저장된 실제 최종 12조건 결과를 표시하고 모델 학습과 Drive 변경을 하지 않는다.
+- fresh: 원본에서 새로 실행. STEP은 diagnose → prepare → screen → refine → lock → final_train → final_test → report. 최종12조건은 처음부터 사전5＋본50이며 새 폴더 team5_final55_from_scratch를 쓴다. 탐색 단계의 저예산5/20에폭과 구분한다.
+- resume: 기존 team5_v2를 team5_v3_E55로 이어 실행한 기록. STEP은 audit → extend → validate → lock → evaluate → report. 기존 Drive 체크포인트가 있어야 한다.
+
+모드 전환 시 런타임을 재시작하고 위부터 실행한다. review 출력은 기존 완료 실험의 실제 CSV이며 통합 파일을 새로 학습한 결과가 아니다. 통합 후 GPU 재학습은 하지 않았다. 이전 코드·출력·자료는 증거 보관용으로 유지한다.
 
 선정 seed42, 분할 seed43, 대표조건 반복 seed42/123, 최종학습 seed42다. 12조건 전체를 여러seed로 반복한 것은 아니다. 최종 파라미터는194954개이며 형상점검의453258개는 초기구조 기록이다.
 

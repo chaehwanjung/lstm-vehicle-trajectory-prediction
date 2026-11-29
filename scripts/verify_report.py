@@ -96,3 +96,23 @@ if brief_manifest.exists():
  refs=[b for b in brief if re.match(r'^\[\d+\] ',b.get('text',''))]
  assert len(refs)==authority['references'] and len(refs)>=8
 print('PASS: notebook code/output preservation, selected interpretations, 12 final results, 30 successful trials, settings, figures and report data')
+
+# 사용자 최종 파일과 배포 파일의 바이트 동일성 검사
+for item in json.loads((R/"results/final_files.json").read_text(encoding="utf-8"))["files"]:
+ assert hashlib.sha256((R/item["path"]).read_bytes()).hexdigest()==item["sha256"], item["path"]
+print("PASS: final code and report files match final source hashes")
+
+# 통합본의 최종 학습 예산과 실제 55에폭 출력 보존을 검사한다.
+unified=json.loads((R/'notebooks/04_csp_lstm_final_integrated.ipynb').read_text(encoding='utf-8'))
+original55=json.loads((R/'notebooks/03_csp_lstm_55epoch_supplement.ipynb').read_text(encoding='utf-8'))
+assert unified['metadata']['final_integrated']['final_main_epochs']==50
+assert unified['metadata']['final_integrated']['final_pretrain_epochs']==5
+for cell in unified['cells']:
+ origin=cell.get('metadata',{}).get('integrated_origin',{})
+ if origin.get('notebook')=='03_csp_lstm_55epoch_supplement.ipynb' and cell['cell_type']=='code':
+  assert cell.get('outputs',[])==original55['cells'][origin['cell_index']].get('outputs',[])
+ if origin.get('notebook')=='02_csp_lstm_trajectory_analysis.ipynb' and origin.get('cell_index')==6:
+  tree=ast.parse(''.join(cell['source']))
+  budget=next(ast.literal_eval(x.value) for x in ast.walk(tree) if isinstance(x,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='FINAL_BUDGET' for t in x.targets))
+  assert budget=={'pretrain_epochs':5,'main_epochs':50}
+print('PASS: integrated final notebook budget and retained actual outputs')

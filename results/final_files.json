@@ -1,0 +1,35 @@
+{
+  "description": "현재 제출 및 열람용 최종 코드와 보고서. 이전 실험은 이 목록에서 제외한다.",
+  "files": [
+    {
+      "path": "notebooks/01_lstm_trajectory_analysis.ipynb",
+      "source_filename": "PBL과제1_5조_결과해석_인사이트포함.ipynb",
+      "sha256": "32ce99f8865e761344c14d2df4ede7d4bbee67408d9e903d40c43ea08650d932"
+    },
+    {
+      "path": "reports/integrated_report.docx",
+      "source_filename": "PBL통합_5조_전체연구보고서_최종.docx",
+      "sha256": "c1cdb39e364469450be1a141347cc1b679448cce2b21594cac1bd861d92b0b4c"
+    },
+    {
+      "path": "reports/integrated_report.pdf",
+      "source_filename": "PBL통합_5조_전체연구보고서_최종.pdf",
+      "sha256": "4d29e60e1040e33295e068d41d75a9f7c6ce5523de079bf314c4eb3a7a9791be"
+    },
+    {
+      "path": "reports/summary_report.docx",
+      "source_filename": "PBL통합_5조_요약보고서_최종.docx",
+      "sha256": "cd787b3403f3e36290250a0c521d35d5779c64352a7d2da7d6766907ede2a18f"
+    },
+    {
+      "path": "reports/summary_report.pdf",
+      "source_filename": "PBL통합_5조_요약보고서_최종.pdf",
+      "sha256": "6955a54286488f4666ae7c24ebe6285c6c36de42335e85fa1e24a682435cf629"
+    },
+    {
+      "path": "notebooks/04_csp_lstm_final_integrated.ipynb",
+      "source_filename": "PBL2_5조_최종통합_분석코드_55에폭.ipynb",
+      "sha256": "d467321524ab9740c4f955c72fb0572bf74cd4d0eacc891ec19d640221157240"
+    }
+  ]
+}

@@ -4,6 +4,19 @@
 
 과제①의 기본 LSTM 8조건과 과제②의 Convolutional Social Pooling LSTM 12조건을 비교한 분석이다. 노트북의 실제 표·그림과 과제② 원본 결과 CSV를 근거로 보고서를 작성했다. 코드·저장 결과·보고서 빌드와 대용량 원본의 다운로드 경로를 함께 관리한다. 모델 학습과 보고서 빌드는 분리한다.
 
+## 최종 제출 파일
+
+아래 코드와 보고서가 최종 수정본이다. 과제②의 최종 결과는 총 55에폭 실행 완료본을 따른다.
+
+| 구분 | 최종 파일 |
+|---|---|
+| 과제① 최종 분석 코드 | [실행 결과와 해석이 포함된 노트북](notebooks/01_lstm_trajectory_analysis.ipynb) |
+| 과제② 최종 분석 코드 | [전처리부터 최종 55에폭까지 통합한 노트북](notebooks/04_csp_lstm_final_integrated.ipynb) |
+| 전체 연구보고서 | [Word](reports/integrated_report.docx) · [PDF](reports/integrated_report.pdf) |
+| 사용자 수정 요약 보고서 | [Word](reports/summary_report.docx) · [PDF](reports/summary_report.pdf) |
+
+최종 파일의 동일성은 [최종본 확인 기록](results/final_files.json)으로 검사한다. 노트북02와 `results/pbl2_original`은 전처리·탐색·기존 25에폭 실행의 이전 기록이며, 최신 시험 결과는 `results/pbl2_E55`다. 최종 통합 노트북 하나에 전처리·후보 탐색·새 55에폭 학습 경로와 기존 완료 결과 재사용 경로를 모두 포함했다. 다른 노트북 파일을 열거나 불러올 필요가 없다. 기본 review는 학습 없이 기존 결과만 표시하며, fresh는 새 폴더에서 처음부터 사전5＋본50으로 수행한다. 노트북02·03은 이전 실행 증거로만 보관한다.
+
 ## 보고서
 
 - [상세 통합 보고서 PDF](reports/integrated_report.pdf) · [Word](reports/integrated_report.docx) · [본문](reports/integrated_report.md)
@@ -21,10 +34,11 @@
 ## 분석 자료
 
 - [과제① 노트북](notebooks/01_lstm_trajectory_analysis.ipynb)
-- [과제② 완료 노트북과 한국어 주석](notebooks/02_csp_lstm_trajectory_analysis.ipynb)
+- [과제② 최종 통합 분석 코드](notebooks/04_csp_lstm_final_integrated.ipynb)
+- [과제② 이전 25에폭 및 전처리·탐색 기록](notebooks/02_csp_lstm_trajectory_analysis.ipynb)
 - [과제② 공통 함수와 모델 소스](src/csp_lstm.py)
 - [과제① 결과표](results/model_comparison.csv)
-- [과제② 원본 시험 CSV](results/pbl2_original/test_results.csv)
+- [과제② 최종 55에폭 시험 CSV](results/pbl2_E55/results/test_results.csv)
 - [과제② 선택 설정](results/pbl2_original/final_protocol.json)
 - [실행과 보관 안내](docs/final_reproduction.md)
 - [과제 요구사항 대조](docs/requirements_check.md)
@@ -79,7 +93,7 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 
 최종학습은 사전5＋본50＝총55에폭이다. 기존25에폭에서30을추가했으며, 구조·학습률·배치·분할·seed를유지했다. 고속도로8조건은기존best가유지됐고 CitySim4조건은갱신됐다. 기존시험자료를이미본뒤의사후보완이며새독립시험이아니다.
 
-- [55에폭 실행 완료 Colab 노트북](notebooks/03_csp_lstm_55epoch_supplement.ipynb): Drive에서내려받은실제실행출력·학습곡선·평가표를포함한다. 시험표를공유ZIP과대조했으며코드·출력은보존했다.
+- [최종 통합 분석 코드](notebooks/04_csp_lstm_final_integrated.ipynb): Drive에서내려받은실제실행출력·학습곡선·평가표를포함한다. 시험표를공유ZIP과대조했으며코드·출력은보존했다.
 - [최종12조건 시험표](results/pbl2_E55/results/test_results.csv) · [검증표](results/pbl2_E55/results/validation_results.csv)
 - [동일1·2·3초 비교](results/pbl2_E55/results/same_time_future_comparison.csv) · [수렴점검](results/pbl2_E55/results/convergence_audit.csv)
 - [대표설정 고정기록](results/pbl2_E55/decisions/selection_locked.json): 고속도로H3/F5, 회전교차로H5/F3. 실제가중치는US101·I80·CitySim별3개다.

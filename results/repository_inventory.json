@@ -1,9 +1,9 @@
 {
   "scope": "코드·저장 결과·원본 그림·보고서·데이터 다운로드 목록. 모델 학습을 실행하지 않음.",
   "counts": {
-    "notebooks": 3,
+    "notebooks": 4,
     "src": 2,
-    "results": 106,
+    "results": 108,
     "assets": 98,
     "reports": 8,
     "report_source": 7,
@@ -27,6 +27,11 @@
       "sha256": "b9334660e0c4e656acf9bc4cdc2d0b74c11f760479195f86c6e83decdd362494"
     },
     {
+      "path": "notebooks/04_csp_lstm_final_integrated.ipynb",
+      "bytes": 3552925,
+      "sha256": "d467321524ab9740c4f955c72fb0572bf74cd4d0eacc891ec19d640221157240"
+    },
+    {
       "path": "src/csp_lstm.py",
       "bytes": 71955,
       "sha256": "bab0c0506b034237464799a68c5515d31789e5685d7113f031dcc305d527e75c"
@@ -35,6 +40,11 @@
       "path": "src/csp_lstm_supplement.py",
       "bytes": 25013,
       "sha256": "6e5036b2514b7d4509607cb0a043cba2c589f8e97e495c314823bcc180a7579a"
+    },
+    {
+      "path": "results/final_files.json",
+      "bytes": 1515,
+      "sha256": "9f38e793829c7a1e5c008661de8b9853c5582a196aeff0dd4d8d24edb4433a46"
     },
     {
       "path": "results/interpretation_integrity.json",
@@ -565,6 +575,11 @@
       "path": "results/stored_evaluation.txt",
       "bytes": 2502,
       "sha256": "6ec959bd1463679119a3ba8d8bc5cebd0de61df5b041d582265c4b441fc0d4c3"
+    },
+    {
+      "path": "results/unified_notebook_checks.json",
+      "bytes": 279,
+      "sha256": "329ac6e613a3f77eeb038c148ba88f2520868a7b569373a4d86d4a7625a6d420"
     },
     {
       "path": "assets/constant_velocity_comparison.png",
@@ -1138,8 +1153,8 @@
     },
     {
       "path": "docs/final_reproduction.md",
-      "bytes": 2607,
-      "sha256": "049d84a3e9317ce317d6cb7440b5e8d3c9452f9794068b4c609e4c93a0f2d2dd"
+      "bytes": 3471,
+      "sha256": "fe677ebf1b02208425e3d6b218271e9119fe1b69a65d4000f3e42771c5551e0e"
     },
     {
       "path": "docs/reproduction.md",

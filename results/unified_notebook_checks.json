@@ -1,0 +1,10 @@
+{
+  "syntax_all_cells": "passed",
+  "review_all_cells": "passed",
+  "review_results": 12,
+  "fresh_main_epochs": 50,
+  "fresh_pretrain_epochs": 5,
+  "fresh_uses_separate_root": true,
+  "e55_retained_outputs_match": "passed",
+  "gpu_retraining_after_integration": false
+}
