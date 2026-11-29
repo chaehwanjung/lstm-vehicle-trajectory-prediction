@@ -1,6 +1,6 @@
 """Validate committed evidence and report inputs without importing ML frameworks."""
 from pathlib import Path
-import ast,csv,json,math
+import ast,csv,json,math,hashlib
 R=Path(__file__).resolve().parents[1]
 def rows(path):
  with path.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
@@ -38,4 +38,16 @@ expected={(r['dataset'],int(r['history_seconds']),int(r['future_seconds'])):r fo
 for row in table['rows']:
  r=expected[(row[0],int(row[1]),int(row[2]))]
  for j,k in enumerate(['MAE_m_course','RMSE_m_course','NLL_feet','CV_RMSE_m_course'],3):assert abs(float(row[j])-float(r[k]))<=.000051
-print('PASS: notebooks syntax, 12 final results, 30 successful trials, selected settings, figures and report data')
+integrity=json.loads((R/'results/interpretation_integrity.json').read_text(encoding='utf-8'))
+for record in integrity['notebooks']:
+ nb=json.loads((R/'notebooks'/record['notebook']).read_text(encoding='utf-8'))
+ code=[c for c in nb['cells'] if c['cell_type']=='code']
+ digest=hashlib.sha256(json.dumps(code,ensure_ascii=False,sort_keys=True).encode('utf-8')).hexdigest()
+ assert digest==record['code_and_output_sha256'], 'Executable code or retained outputs changed'
+ assert len(code)==record['code_cells']
+ for i,c in enumerate(nb['cells']):
+  if c['cell_type']=='code':
+   next_cell=nb['cells'][i+1]
+   assert next_cell['cell_type']=='markdown' and next_cell.get('metadata',{}).get('interpretation')
+ assert any(c.get('metadata',{}).get('final_interpretation') for c in nb['cells'])
+print('PASS: notebook code/output preservation, 61 cell interpretations, 12 final results, 30 successful trials, settings, figures and report data')

@@ -1,0 +1,19 @@
+{
+  "purpose": "해석만 추가하고 코드·기존 출력을 보존했는지 검증",
+  "notebooks": [
+    {
+      "notebook": "01_lstm_trajectory_analysis.ipynb",
+      "code_and_output_sha256": "b5aa706de29a3d3a637a5620f9a8e354bf5d3da22ff7dc882ecec0320f45418a",
+      "code_cells": 35,
+      "interpretation_cells": 35
+    },
+    {
+      "notebook": "02_csp_lstm_trajectory_analysis.ipynb",
+      "code_and_output_sha256": "c7c39433e898b12f5ac8762f110b12fb791deb88928fb1ed1d5fea105f7ae1cf",
+      "code_cells": 26,
+      "interpretation_cells": 26
+    }
+  ],
+  "bootstrap_interval_status": "과제① 저장 실행 출력 미확인으로 관찰 결론에서 제외",
+  "model_retraining": false
+}
