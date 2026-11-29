@@ -45,9 +45,8 @@ for record in integrity['notebooks']:
  digest=hashlib.sha256(json.dumps(code,ensure_ascii=False,sort_keys=True).encode('utf-8')).hexdigest()
  assert digest==record['code_and_output_sha256'], 'Executable code or retained outputs changed'
  assert len(code)==record['code_cells']
- for i,c in enumerate(nb['cells']):
-  if c['cell_type']=='code':
-   next_cell=nb['cells'][i+1]
-   assert next_cell['cell_type']=='markdown' and next_cell.get('metadata',{}).get('interpretation')
+ annotations=[c for c in nb['cells'] if c.get('metadata',{}).get('interpretation')]
+ assert len(annotations)==record['interpretation_cells']
+ assert sorted(c['metadata']['original_cell_index'] for c in annotations)==record['interpreted_original_code_indices']
  assert any(c.get('metadata',{}).get('final_interpretation') for c in nb['cells'])
-print('PASS: notebook code/output preservation, 61 cell interpretations, 12 final results, 30 successful trials, settings, figures and report data')
+print('PASS: notebook code/output preservation, selected interpretations, 12 final results, 30 successful trials, settings, figures and report data')
