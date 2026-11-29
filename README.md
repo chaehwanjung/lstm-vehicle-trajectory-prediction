@@ -48,3 +48,6 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 ## 방법과 출처
 
 수업의 기본 LSTM 및 Deo·Trivedi의 CSP-LSTM 구조를 기준으로 했다. CitySim 진입·진출 매핑은 원본의 시간 방향으로 점검해 수정했다. Random Search와 단계적 예산 분리의 개념을 참고했지만 Hyperband 구현은 아니다. 예측모형 연구5편 비교와 참고문헌은 통합 보고서에 수록했다.
+
+수치 설정별 값·출처·선택 이유·한계 60개 항목은 [설정 근거표](results/numerical_settings_rationale.csv)와 상세 보고서 부록 C에 정리했다. 문헌 기준값, 자체 계산 예산, 검증 선택값을 구분하며 전수 탐색이나 전역 최적성을 주장하지 않는다.
+
