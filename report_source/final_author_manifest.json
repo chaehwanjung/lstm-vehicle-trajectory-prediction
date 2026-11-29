@@ -1,0 +1,11 @@
+{
+  "authority": "report_source/final_author_edited.docx",
+  "original_filename": "PBL통합_5조_상세보고서_단락간격_연속배치.docx",
+  "sha256": "e6cc97137f68d791e8ca4b3884019e2291caf625d60763713d83816e7d3d4eb6",
+  "tables": 22,
+  "figures": 25,
+  "policy": "사용자 최종 편집 DOCX의 내용과 서식을 그대로 보존한다. JSON·Markdown은 내용 추출본이며 상세 DOCX를 재조판하지 않는다.",
+  "pdf_sha256": "05ffa02c07540668ed3a9fd5a7ac52c116c53e8b077aaeec08306a288ecf0bba",
+  "pdf_pages": 31,
+  "pdf_rendering": "Microsoft Word에서 기준 DOCX를 읽기 전용으로 열어 PDF 저장 후 31페이지 시각 검수"
+}

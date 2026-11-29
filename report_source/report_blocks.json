@@ -6,15 +6,15 @@
   },
   {
     "type": "paragraph",
-    "text": "교통물류데이터과학 및 인공지능 PBL 과제①·② 통합 분석 보고서 | 5조 정채환·진하영·최형빈·전재현 | 2026년 11월 29일"
+    "text": "교통물류데이터과학 및 인공지능 PBL 과제①·② 통합 분석 보고서 | 5조 정채환·전재현·진하영·최형빈"
   },
   {
     "type": "paragraph",
-    "text": "분석 요약  본 연구는 과거 차량 궤적으로 미래 위치를 예측하고, 모델 용량·관측 길이·예측 길이 및 도로별 자료 차이에 따른 성능을 비교했다. 과제①은 제공된 전처리 US-101 10,000개 시나리오로 기본 LSTM 8조건을, 과제②는 배정된 US-101·I-80·CitySim 에서 차량 200대씩 선정해 Convolutional Social Pooling LSTM 12조건을 평가했다. 과제①의 선택 모델은 일정속도보다 Ego 구간 전체 RMSE 가 낮았지만 분할 중첩이 확인됐다. 과제②는 검증 기반 2단계 탐색 후에도 일정속도보다 RMSE 가 낮은 조건이 1/12개였다. 따라서 복잡한 구조의 일률적 우월성보다 평가 조건과 실패 양상을 중심으로 결과를 해석한다."
+    "text": "분석 요약: 본 연구는 과거 차량 궤적으로 미래 위치를 예측하고, 모델 용량·관측 길이·예측 길이 및 도로별 자료 차이에 따른 성능을 비교했다. 과제①은 제공된 전처리 US-101 10,000개 시나리오로 기본 LSTM 8조건을, 과제②는 배정된 US-101·I-80·CitySim에서 차량 200대씩 선정해 Convolutional Social Pooling LSTM 12조건을 평가했다. 과제①의 선택 모델은 일정속도보다 Ego 구간 전체 RMSE 가 낮았지만 분할 중첩이 확인됐다. 과제②는 검증 기반 2단계 탐색 후에도 일정속도보다 RMSE 가 낮은 조건이 1/12개였다. 따라서 복잡한 구조의 일률적 우월성보다 평가 조건과 실패 양상을 중심으로 결과를 해석한다."
   },
   {
     "type": "paragraph",
-    "text": "자료 범위  완료된 두 노트북의 출력과 과제② 전체 실행 결과 ZIP의 원본 CSV·모델 설정·PNG를 대조했다. 과제②의 최종 12개 설정과 시험 결과를 확인했으며, ZIP에는 탐색과 최종 학습의 best·last 체크포인트가 각각 42개 보관돼 있다. 표는 읽기 쉽도록 반올림했으며 학습·시험 점수를 새로 생성하지 않았다. 그림은 실제 분석 결과를 사용했다."
+    "text": "자료 범위 완료된 두 노트북의 출력과 과제② 전체 실행 결과 ZIP의 원본 CSV·모델 설정·PNG를 대조했다. 과제②의 최종 12개 설정과 시험 결과를 확인했으며, ZIP에는 탐색과 최종 학습의 best·last 체크포인트가 각각 42개 보관돼 있다. 표는 읽기 쉽도록 반올림했으며 학습·시험 점수를 새로 생성하지 않았다. 그림은 실제 분석 결과를 사용했다."
   },
   {
     "type": "heading",
@@ -27,7 +27,7 @@
   },
   {
     "type": "paragraph",
-    "text": "과제①에서는 기본 LSTM 의 용량과 시간 조건을 통제해 비교한다. 과제②에서는 실제 원자료에서 입력을 구축하고, 이웃 차량의 상대적 공간 관계와 행동별 미래 분포를 포함한다. 두 과제는 데이터 구성·분할·출력 대상·지표 정의가 달라 동일 테스트에서 구조 하나만 바꾼 실험이 아니다. 따라서 두 점수의 차이를 모델 구조의 개선율로 계산하지 않는다."
+    "text": "과제①에서는 기본 LSTM의 용량과 시간 조건을 통제해 비교한다. 과제②에서는 실제 원자료에서 입력을 구축하고, 이웃 차량의 상대적 공간 관계와 행동별 미래 분포를 포함한다. 두 과제는 데이터 구성·분할·출력 대상·지표 정의가 달라 동일 테스트에서 구조 하나만 바꾼 실험이 아니다. 따라서 두 점수의 차이를 모델 구조의 개선율로 계산하지 않는다."
   },
   {
     "type": "table",
@@ -126,7 +126,7 @@
   },
   {
     "type": "paragraph",
-    "text": "Deo 와 Trivedi 의 두 연구는 행동 조건별 여러 미래를 다루고, CSP 연구는 이웃의 공간 배치를 합성곱으로 통합한다. Hasan 등의 pooling 연구는 극좌표·방향 정보를 사용하며 회전교차로 연구는 rounD 에서 행동별 기준 경로를 사용한다. TraPHic 은 교통 참여자의 이질성과 가중 상호작용을 고려한다. 이 흐름은 현재의 고정 거리 격자와 단일 MAP 궤적에 한계가 있음을 설명하는 비교 틀이며, 해당 모델을 본 코드에 혼합했다는 뜻은 아니다. [1–5]"
+    "text": "Deo 와 Trivedi의 두 연구는 행동 조건별 여러 미래를 다루고, CSP 연구는 이웃의 공간 배치를 합성곱으로 통합한다. Hasan 등의 pooling 연구는 극좌표·방향 정보를 사용하며 회전교차로 연구는 rounD에서 행동별 기준 경로를 사용한다. TraPHic 은 교통 참여자의 이질성과 가중 상호작용을 고려한다. 이 흐름은 현재의 고정 거리 격자와 단일 MAP 궤적에 한계가 있음을 설명하는 비교 틀이며, 해당 모델을 본 코드에 혼합했다는 뜻은 아니다. [1–5]"
   },
   {
     "type": "paragraph",
@@ -173,8 +173,8 @@
       ],
       [
         "점수",
-        "정규화 7대성분 MAE/RMSE,추가 Ego 지표",
-        "Ego MAE/RMSE(m),혼합 NLL(feet 밀도)"
+        "정규화 7대성분 MAE/RMSE추가 Ego 지표",
+        "Ego MAE/RMSE(m)혼합NLL(feet 밀도)"
       ]
     ],
     "widths": [
@@ -185,7 +185,7 @@
   },
   {
     "type": "paragraph",
-    "text": "학습 자료는 가중치 추정, 검증 자료는 checkpoint 와 탐색 후보 선택, 시험 자료는 최종 보고에 사용한다. 과제①은 동일 차량·프레임 중첩이 확인된 시나리오 분할이고, 과제②는 Ego 차량 ID 를 분리했지만 주변 차량·같은 시간 장면의 중첩까지 배제한 설계는 아니다. 성능의 해석 범위는 이러한 분할 조건에 제한된다."
+    "text": "학습 자료는 가중치 추정, 검증 자료는 checkpoint 와 탐색 후보 선택, 시험 자료는 최종 보고에 사용한다. 과제①은 동일 차량·프레임 중첩이 확인된 시나리오 분할이고, 과제②는 Ego 차량 ID를 분리했지만 주변 차량·같은 시간 장면의 중첩까지 배제한 설계는 아니다. 성능의 해석 범위는 이러한 분할 조건에 제한된다."
   },
   {
     "type": "heading",
@@ -207,13 +207,13 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_17_2.png",
+    "path": "assets/final_author_edited/figure_01.png",
     "caption": "과제① 시나리오별 평균 속도·가속도와 차로 상태 분포",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_19_2.png",
+    "path": "assets/final_author_edited/figure_02.png",
     "caption": "과제① 차로 상태별 운동 특성 비교",
     "width_cm": 16.5
   },
@@ -366,15 +366,15 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/curves_1_4.png",
+    "path": "assets/final_author_edited/figure_03.png",
     "caption": "과제① 실험 1~4 학습·검증 손실곡선",
-    "width_cm": 15.5
+    "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/curves_5_8.png",
+    "path": "assets/final_author_edited/figure_04.png",
     "caption": "과제① 실험 5~8 학습·검증 손실곡선",
-    "width_cm": 15.5
+    "width_cm": 16.5
   },
   {
     "type": "paragraph",
@@ -387,7 +387,7 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_69_0.png",
+    "path": "assets/final_author_edited/figure_05.png",
     "caption": "과제① 같은 평가 사례의 실제·예측 Ego 궤적 비교",
     "width_cm": 16.5
   },
@@ -397,13 +397,13 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_27_0.png",
+    "path": "assets/final_author_edited/figure_06.png",
     "caption": "과제① 예측 시점별 Ego MAE·RMSE",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_27_1.png",
+    "path": "assets/final_author_edited/figure_07.png",
     "caption": "과제① 차로 ID 유지·변화 집단의 Ego RMSE",
     "width_cm": 16.5
   },
@@ -413,18 +413,17 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_32_0.png",
+    "path": "assets/final_author_edited/figure_08.png",
     "caption": "과제① 정지·감속·기타 상황의 MAE 와 마지막 종방향 오차",
     "width_cm": 16.5
   },
   {
     "type": "paragraph",
-    "text": "실제 마지막 종방향 이동이 없는 정지 집단에서 예측 마지막 오차 평균은 3초 +1.7370, 5초 +4.4850이었다. 평균 MAE가 가장 크지 않더라도 특정 방향 편향은 남을 수 있다. 이는 정지 상황 진단의 필요성을 보여주며 실제 사고 위험을 계산한 결과는 아니다.",
-    "interpretation": true
+    "text": "실제 마지막 종방향 이동이 없는 정지 집단에서 예측 마지막 오차 평균은 3초 +1.7370, 5초 +4.4850이었다. 평균 MAE가 가장 크지 않더라도 특정 방향 편향은 남을 수 있다. 이는 정지 상황 진단의 필요성을 보여주며 실제 사고 위험을 계산한 결과는 아니다."
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_41_0.png",
+    "path": "assets/final_author_edited/figure_09.png",
     "caption": "과제① 시간별 평균 오차와 경험적 10~90백분위 범위",
     "width_cm": 16.5
   },
@@ -459,8 +458,8 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl1/cell_44_2.png",
-    "caption": "과제① 일정속도와 LSTM 의 예측 시점별 Ego RMSE",
+    "path": "assets/final_author_edited/figure_10.png",
+    "caption": "과제① 일정속도와 LSTM의 예측 시점별 Ego RMSE",
     "width_cm": 16.5
   },
   {
@@ -532,7 +531,7 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell17_figure01.png",
+    "path": "assets/final_author_edited/figure_11.png",
     "caption": "과제② 차량 수·시간 필터·시작점 간격 후보별 예측 사례 수",
     "width_cm": 16.5
   },
@@ -551,8 +550,8 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell23_figure01.png",
-    "caption": "CitySim 실제 차로 전환의 시간 방향 확인  원은시작 사각형은끝 화살표는시간증가",
+    "path": "assets/final_author_edited/figure_12.png",
+    "caption": "CitySim 실제 차로 전환의 시간 방향 확인 원은시작 사각형은끝 화살표는시간증가",
     "width_cm": 16.5
   },
   {
@@ -593,7 +592,11 @@
   },
   {
     "type": "paragraph",
-    "text": "그림과 전환 집계에서 0→7·0→11은 진출, 1→0·8→0은 진입에 해당함을 확인했다. 수정한 공통 함수를 행동 라벨과 이웃 격자에 적용했다. 라벨 2의 희소성은 남았으며 클래스 번호를 고속도로의 같은 행동으로 해석하지 않는다. 입력·라벨 정합을 바로잡은 것으로 수정 전후 예측 성능의 통제 실험은 수행하지 않았다."
+    "text": "그림과 전환 집계에서 0→7·0→11은 진출, 1→0·8→0은 진입에 해당함을 확인했다. 수정한 공통 함수를 행동 라벨과 이웃 격자에 적용했다. 라벨 2의 희소성은 남았으며 클래스 번호를 고속도로의 "
+  },
+  {
+    "type": "paragraph",
+    "text": "같은 행동으로 해석하지 않는다. 입력·라벨 정합을 바로잡은 것으로 수정 전후 예측 성능의 통제 실험은 수행하지 않았다."
   },
   {
     "type": "heading",
@@ -645,19 +648,19 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell27_figure01.png",
+    "path": "assets/final_author_edited/figure_13.png",
     "caption": "과제② US101 전처리 후 속도·행동 분포와 대표 궤적",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell27_figure02.png",
+    "path": "assets/final_author_edited/figure_14.png",
     "caption": "과제② I80 전처리 후 속도·행동 분포와 대표 궤적",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell27_figure03.png",
+    "path": "assets/final_author_edited/figure_15.png",
     "caption": "과제② CitySim 전처리 후 속도·행동 분포와 대표 궤적",
     "width_cm": 16.5
   },
@@ -695,7 +698,7 @@
         "64 / 16, 격자 13×3"
       ],
       [
-        "Dropout / 파라미터",
+        "Dropout/파라미터",
         "0 / 194954개"
       ],
       [
@@ -921,8 +924,7 @@
   },
   {
     "type": "paragraph",
-    "text": "R03은 6개 자료·seed 블록에서 세 지표가 모두 가장 낮아 후보 선택 방향이 일관됐다. 그러나 CitySim RMSE의 seed 표준편차는 0.8036m로 R01 0.1679m보다 컸다. 평균의 개선과 실행 간 안정성은 별도 질문이며 두 번의 반복으로 통계적 우월성을 확정하지 않는다.",
-    "interpretation": true
+    "text": "R03은 6개 자료·seed 블록에서 세 지표가 모두 가장 낮아 후보 선택 방향이 일관됐다. 그러나 CitySim RMSE의 seed 표준편차는 0.8036m로 R01 0.1679m보다 컸다. 평균의 개선과 실행 간 안정성은 별도 질문이며 두 번의 반복으로 통계적 우월성을 확정하지 않는다."
   },
   {
     "type": "paragraph",
@@ -1089,8 +1091,7 @@
   },
   {
     "type": "paragraph",
-    "text": "I-80은 과거 3→5초에서 미래 3초 NLL이 3.2514→3.2394로 낮아졌으나 RMSE는 1.5043→1.6243m로 높아졌다. 확률분포의 적합성과 가장 높은 확률의 단일 궤적 정확도는 같은 목표가 아니다. NLL로 선택한 모델은 NLL·거리 지표를 함께 해석해야 하며 유리한 지표만 선택해 결론 내리지 않는다.",
-    "interpretation": true
+    "text": "I-80은 과거 3→5초에서 미래 3초 NLL이 3.2514→3.2394로 낮아졌으나 RMSE는 1.5043→1.6243m로 높아졌다. 확률분포의 적합성과 가장 높은 확률의 단일 궤적 정확도는 같은 목표가 아니다. NLL로 선택한 모델은 NLL·거리 지표를 함께 해석해야 하며 유리한 지표만 선택해 결론 내리지 않는다."
   },
   {
     "type": "heading",
@@ -1107,27 +1108,27 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure01.png",
+    "path": "assets/final_author_edited/figure_16.png",
     "caption": "CitySim 과거 5초 미래 3초의 시점별 RMSE·MAE·NLL 과 일정속도 기준",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure02.png",
-    "caption": "CitySim 과거 5초 미래 3초의 실제·예측 궤적  시험 첫 사례",
-    "width_cm": 12.8
+    "path": "assets/final_author_edited/figure_17.png",
+    "caption": "CitySim 과거 5초 미래 3초의 실제·예측 궤적 시험 첫 사례",
+    "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure03.png",
+    "path": "assets/final_author_edited/figure_18.png",
     "caption": "CitySim 과거 5초 미래 5초의 시점별 오차",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure04.png",
-    "caption": "CitySim 과거 5초 미래 5초의 실제·예측 궤적  시험 첫 사례",
-    "width_cm": 12.8
+    "path": "assets/final_author_edited/figure_19.png",
+    "caption": "CitySim 과거 5초 미래 5초의 실제·예측 궤적 시험 첫 사례",
+    "width_cm": 16.5
   },
   {
     "type": "paragraph",
@@ -1135,27 +1136,27 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure07.png",
+    "path": "assets/final_author_edited/figure_20.png",
     "caption": "I80 과거 3초 미래 5초의 시점별 오차와 일정속도 비교",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure08.png",
-    "caption": "I80 과거 3초 미래 5초의 실제·예측 궤적  시험 첫 사례",
-    "width_cm": 12.8
+    "path": "assets/final_author_edited/figure_21.png",
+    "caption": "I80 과거 3초 미래 5초의 실제·예측 궤적 시험 첫 사례",
+    "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure11.png",
+    "path": "assets/final_author_edited/figure_22.png",
     "caption": "US101 과거 3초 미래 5초의 시점별 오차와 일정속도 비교",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell51_figure12.png",
-    "caption": "US101 과거 3초 미래 5초의 실제·예측 궤적  시험 첫 사례",
-    "width_cm": 12.8
+    "path": "assets/final_author_edited/figure_23.png",
+    "caption": "US101 과거 3초 미래 5초의 실제·예측 궤적 시험 첫 사례",
+    "width_cm": 16.5
   },
   {
     "type": "heading",
@@ -1168,13 +1169,13 @@
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell45_figure07.png",
-    "caption": "I80 과거 5초 미래 3초의 학습 진단  검증 최선 가중치 선택",
+    "path": "assets/final_author_edited/figure_24.png",
+    "caption": "I80 과거 5초 미래 3초의 학습 진단 검증 최선 가중치 선택",
     "width_cm": 16.5
   },
   {
     "type": "figure",
-    "path": "assets/pbl2/cell45_figure12.png",
+    "path": "assets/final_author_edited/figure_25.png",
     "caption": "CitySim 과거 5초 미래 5초의 학습 진단",
     "width_cm": 16.5
   },
@@ -1267,8 +1268,8 @@
   },
   {
     "type": "heading",
-    "level": 2,
-    "text": "7.1 최종 해석과 핵심 시사점"
+    "text": "7.1 최종 해석과 핵심 시사점",
+    "level": 2
   },
   {
     "type": "paragraph",
@@ -1348,8 +1349,8 @@
   },
   {
     "type": "heading",
-    "level": 1,
-    "text": "부록 C 수치 설정의 출처와 선택 근거"
+    "text": "부록 C 수치 설정의 출처와 선택 근거",
+    "level": 1
   },
   {
     "type": "paragraph",
@@ -1657,7 +1658,7 @@
         "1차 원시 조합·실행",
         "2×3×3×3=54개 중 기준2+무작위2",
         "우리 예산＋Random Search 개념 [7]",
-        "전수 학습 아님. 실제1차 학습률0.001/0.0003,배치64/128,dropout0/0.3만 실행됐다.0.003·32·0.1은 미실행 후보다."
+        "전수 학습 아님. 실제1차 학습률0.001/0.0003\n배치64/128\ndropout 0/0.3만 실행\n0.003·32·0.1은 미실행 후보."
       ],
       [
         "후보 무작위 seed",
@@ -1681,11 +1682,11 @@
         "2차 학습률 범위",
         "선별값×0.5/1/2,0.0001~0.003제한",
         "우리 국소 비교 규칙",
-        "최종실행0.0005/0.001/0.002.주변 배율·상하한은 계산 예산 선택이며 문헌 보장 최적범위가 아니다."
+        "최종실행0.0005/0.001/0.002\n주변 배율·상하한은 계산 예산 선택이며 문헌 보장 최적범위가 아니다."
       ],
       [
         "2차 반복·예산",
-        "최대3후보×세자료×seed42/123,사전5+본20",
+        "최대3후보×세자료×seed42/123\n사전5+본20",
         "우리 계산 예산·변동 확인 [8은개념만]",
         "18건. 두 반복은 정밀 신뢰도·유의성의 증명이 아니다. Hyperband 구현도 아니다."
       ],
@@ -1856,10 +1857,22 @@
   },
   {
     "type": "paragraph",
-    "text": "[11] 원저자 기준값 직접 확인: train.py https://github.com/nachiket92/conv-social-pooling/blob/master/train.py ; utils.py https://github.com/nachiket92/conv-social-pooling/blob/master/utils.py ; model.py https://github.com/nachiket92/conv-social-pooling/blob/master/model.py"
+    "text": "[11] 원저자 기준값 직접 확인: "
   },
   {
     "type": "paragraph",
-    "text": "[12] PyTorch Adam 공식 문서. 학습률 기본값 lr=0.001. https://docs.pytorch.org/docs/stable/generated/torch.optim.Adam.html"
+    "text": "train.py:  https://github.com/nachiket92/conv-social-pooling/blob/master/train.py"
+  },
+  {
+    "type": "paragraph",
+    "text": "utils.py: https://github.com/nachiket92/conv-social-pooling/blob/master/utils.py"
+  },
+  {
+    "type": "paragraph",
+    "text": "model.py: https://github.com/nachiket92/conv-social-pooling/blob/master/model.py"
+  },
+  {
+    "type": "paragraph",
+    "text": "[12] PyTorch Adam 공식 문서. 학습률 기본값 lr=0.001 https://docs.pytorch.org/docs/stable/generated/torch.optim.Adam.html"
   }
 ]

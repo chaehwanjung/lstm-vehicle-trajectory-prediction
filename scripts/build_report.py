@@ -1,5 +1,5 @@
 """Build the Korean report from committed evidence; never trains models."""
-import argparse,json,os
+import argparse,json,os,shutil
 from pathlib import Path
 from docx import Document
 from docx.shared import Cm,Pt,RGBColor
@@ -85,7 +85,7 @@ def build(source='report_blocks.json',basename='integrated_report'):
      if i==0:
       shade=OxmlElement('w:shd');shade.set(qn('w:fill'),'EFEFEF');cpr.append(shade)
    md += ['**표 '+str(table_no)+' '+b['title']+'**','', '| '+' | '.join(b['headers'])+' |','| '+' | '.join(['---']*cols)+' |']
-   md += ['| '+' | '.join(str(x).replace('|','/') for x in row)+' |' for row in b['rows']]+['']
+   md += ['| '+' | '.join(str(x).replace('|','/').replace('\n','<br>') for x in row)+' |' for row in b['rows']]+['']
  for st in doc.styles:
   pr=st.element.find(qn('w:pPr'))
   if pr is not None:
@@ -94,7 +94,12 @@ def build(source='report_blocks.json',basename='integrated_report'):
   if p._p.pPr is not None:
    for e in list(p._p.pPr.findall(qn('w:pBdr'))):p._p.pPr.remove(e)
  out=ROOT/'reports';out.mkdir(exist_ok=True)
- doc.save(out/(basename+'.docx'))
+ authority=ROOT/'report_source/final_author_edited.docx'
+ if basename=='integrated_report' and authority.exists():
+  # 사용자 최종 편집본은 재조판하지 않고 파일 전체를 그대로 배포한다.
+  shutil.copyfile(authority,out/(basename+'.docx'))
+ else:
+  doc.save(out/(basename+'.docx'))
  (out/(basename+'.md')).write_text('\n'.join(md),encoding='utf-8')
  print('Built report:',len(blocks),'blocks;',table_no,'tables;',fig_no,'figures')
 if __name__=='__main__':

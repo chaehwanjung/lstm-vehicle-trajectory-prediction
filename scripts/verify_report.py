@@ -39,6 +39,13 @@ for row in table['rows']:
  r=expected[(row[0],int(row[1]),int(row[2]))]
  for j,k in enumerate(['MAE_m_course','RMSE_m_course','NLL_feet','CV_RMSE_m_course'],3):assert abs(float(row[j])-float(r[k]))<=.000051
 integrity=json.loads((R/'results/interpretation_integrity.json').read_text(encoding='utf-8'))
+author_manifest=R/'report_source/final_author_manifest.json'
+if author_manifest.exists():
+ authority=json.loads(author_manifest.read_text(encoding='utf-8'))
+ assert hashlib.sha256((R/authority['authority']).read_bytes()).hexdigest()==authority['sha256']
+ assert (R/'reports/integrated_report.docx').read_bytes()==(R/authority['authority']).read_bytes(), 'Final author DOCX was overwritten'
+ if 'pdf_sha256' in authority:
+  assert hashlib.sha256((R/'reports/integrated_report.pdf').read_bytes()).hexdigest()==authority['pdf_sha256'], 'Reviewed Word PDF changed'
 for record in integrity['notebooks']:
  nb=json.loads((R/'notebooks'/record['notebook']).read_text(encoding='utf-8'))
  code=[c for c in nb['cells'] if c['cell_type']=='code']
