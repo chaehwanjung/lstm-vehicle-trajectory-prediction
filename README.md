@@ -53,7 +53,7 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 
 ## 최종 보고서 기준본
 
-사용자가 직접 최종 편집한 Word 파일을 [최종 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. 자동 빌드는 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. `report_blocks.json`과 Markdown은 기준 DOCX의 내용을 추출한 자료다. 교수님용 요약본은 같은 분석 결과와 팀원 표기를 따르되 2페이지 요약 형식을 유지한다. 코드·실험 수치는 변경하지 않았다.
+사용자가 직접 최종 편집한 Word 파일을 [상세 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. [교수님용 DOCX 기준본](report_source/final_professor_edited.docx)은 사용자가 편집한 본문·표·페이지 배치를 보존하고 논문을 8편으로 보완한 3페이지 문서다. 자동 빌드는 두 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. JSON과 Markdown은 기준 DOCX의 내용 추출본이다. 코드·실험 수치는 변경하지 않았다.
 
 ## 해석 범위
 

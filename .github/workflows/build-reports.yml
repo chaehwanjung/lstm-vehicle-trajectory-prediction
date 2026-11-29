@@ -44,5 +44,6 @@ jobs:
             reports/integrated_report.md
             reports/professor_brief.md
             report_source/final_author_manifest.json
+            report_source/final_professor_manifest.json
             build/pdf/*.pdf
           retention-days: 90

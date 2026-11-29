@@ -1,0 +1,44 @@
+{
+  "authority": "report_source/final_professor_edited.docx",
+  "sha256": "ab7aac14ea881ec2cb303904d612d746d3473101830415f09d6fe26c033acce5",
+  "original_filename": "PBL통합_5조_교수님용_핵심보고서_2페이지.docx",
+  "references": 8,
+  "reference_links": [
+    {
+      "number": 1,
+      "url": "https://arxiv.org/abs/1805.05499"
+    },
+    {
+      "number": 2,
+      "url": "https://arxiv.org/abs/1805.06771"
+    },
+    {
+      "number": 3,
+      "url": "https://arxiv.org/abs/2104.14079"
+    },
+    {
+      "number": 4,
+      "url": "https://arxiv.org/abs/2104.11180"
+    },
+    {
+      "number": 5,
+      "url": "https://arxiv.org/abs/1812.04767"
+    },
+    {
+      "number": 6,
+      "url": "https://doi.org/10.1177/03611981231185768"
+    },
+    {
+      "number": 7,
+      "url": "https://www.jmlr.org/papers/v13/bergstra12a.html"
+    },
+    {
+      "number": 8,
+      "url": "https://www.jmlr.org/papers/v18/16-558.html"
+    }
+  ],
+  "policy": "사용자 수정 교수님용 DOCX의 본문·표·서식을 유지하고 참고논문만 확대했다. 자동 빌드는 기준 DOCX를 그대로 복사한다.",
+  "pdf_sha256": "a751a311d24055189454346702949edca8d9edfa0a952b0a0956e556a86a4bc2",
+  "pdf_pages": 3,
+  "pdf_rendering": "Microsoft Word PDF 저장 후 전체 3페이지 시각 검수"
+}

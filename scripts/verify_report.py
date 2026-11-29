@@ -56,4 +56,14 @@ for record in integrity['notebooks']:
  assert len(annotations)==record['interpretation_cells']
  assert sorted(c['metadata']['original_cell_index'] for c in annotations)==record['interpreted_original_code_indices']
  assert any(c.get('metadata',{}).get('final_interpretation') for c in nb['cells'])
+brief_manifest=R/'report_source/final_professor_manifest.json'
+if brief_manifest.exists():
+ authority=json.loads(brief_manifest.read_text(encoding='utf-8'))
+ assert hashlib.sha256((R/authority['authority']).read_bytes()).hexdigest()==authority['sha256']
+ assert (R/'reports/professor_brief.docx').read_bytes()==(R/authority['authority']).read_bytes()
+ if 'pdf_sha256' in authority:
+  assert hashlib.sha256((R/'reports/professor_brief.pdf').read_bytes()).hexdigest()==authority['pdf_sha256']
+ brief=json.loads((R/'report_source/professor_brief_blocks.json').read_text(encoding='utf-8'))
+ refs=[b for b in brief if b.get('text','').startswith(tuple('['+str(i)+'] ' for i in range(1,9)))]
+ assert len(refs)==authority['references']==8
 print('PASS: notebook code/output preservation, selected interpretations, 12 final results, 30 successful trials, settings, figures and report data')

@@ -94,8 +94,8 @@ def build(source='report_blocks.json',basename='integrated_report'):
   if p._p.pPr is not None:
    for e in list(p._p.pPr.findall(qn('w:pBdr'))):p._p.pPr.remove(e)
  out=ROOT/'reports';out.mkdir(exist_ok=True)
- authority=ROOT/'report_source/final_author_edited.docx'
- if basename=='integrated_report' and authority.exists():
+ authority=ROOT/'report_source'/('final_author_edited.docx' if basename=='integrated_report' else 'final_professor_edited.docx')
+ if authority.exists():
   # 사용자 최종 편집본은 재조판하지 않고 파일 전체를 그대로 배포한다.
   shutil.copyfile(authority,out/(basename+'.docx'))
  else:
