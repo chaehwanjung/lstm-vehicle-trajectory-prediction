@@ -1,11 +1,11 @@
 {
   "authority": "report_source/final_author_edited.docx",
-  "original_filename": "PBL통합_5조_상세보고서_단락간격_연속배치.docx",
-  "sha256": "1d5471f351357e280e4b5bfc815fb55bfe2c1f6c66c3007b6712099eae8a765c",
+  "original_filename": "PBL통합_5조_전체연구보고서_최종.docx",
+  "sha256": "c1cdb39e364469450be1a141347cc1b679448cce2b21594cac1bd861d92b0b4c",
   "tables": 22,
   "figures": 25,
-  "policy": "사용자 편집 서식을 유지하며55에폭 보완 ZIP의 실제 결과·동일시점 비교·사후보완 한계를 반영했다.",
-  "pdf_rendering": "55에폭 실제 ZIP 반영 후 Word PDF 전 페이지 시각 검수",
-  "pdf_pages": 35,
-  "pdf_sha256": "d0ac7a7fcba76d2e067a623cbe6d310f71ea24072942e297eaf93763e10c4b03"
+  "policy": "사용자 최종 편집본의 내용과 서식을 그대로 보존한다.",
+  "pdf_rendering": "최종 Word에서 PDF 변환 후 전체 페이지 배치 확인",
+  "pdf_pages": 27,
+  "pdf_sha256": "4d29e60e1040e33295e068d41d75a9f7c6ce5523de079bf314c4eb3a7a9791be"
 }
