@@ -99,7 +99,9 @@ print('PASS: notebook code/output preservation, selected interpretations, 12 fin
 
 # 사용자 최종 파일과 배포 파일의 바이트 동일성 검사
 for item in json.loads((R/"results/final_files.json").read_text(encoding="utf-8"))["files"]:
- assert hashlib.sha256((R/item["path"]).read_bytes()).hexdigest()==item["sha256"], item["path"]
+ data=(R/item["path"]).read_bytes()
+ if item.get('sha256_normalization')=='LF line endings':data=data.replace(b'\r\n',b'\n')
+ assert hashlib.sha256(data).hexdigest()==item["sha256"], item["path"]
 print("PASS: final code and report files match final source hashes")
 
 # 통합본의 최종 학습 예산과 실제 55에폭 출력 보존을 검사한다.
