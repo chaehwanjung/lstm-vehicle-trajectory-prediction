@@ -1,6 +1,6 @@
 """Validate committed evidence and report inputs without importing ML frameworks."""
 from pathlib import Path
-import ast,csv,json,math,hashlib
+import ast,csv,json,math,hashlib,re
 R=Path(__file__).resolve().parents[1]
 def rows(path):
  with path.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
@@ -64,6 +64,6 @@ if brief_manifest.exists():
  if 'pdf_sha256' in authority:
   assert hashlib.sha256((R/'reports/professor_brief.pdf').read_bytes()).hexdigest()==authority['pdf_sha256']
  brief=json.loads((R/'report_source/professor_brief_blocks.json').read_text(encoding='utf-8'))
- refs=[b for b in brief if b.get('text','').startswith(tuple('['+str(i)+'] ' for i in range(1,9)))]
- assert len(refs)==authority['references']==8
+ refs=[b for b in brief if re.match(r'^\[\d+\] ',b.get('text',''))]
+ assert len(refs)==authority['references'] and len(refs)>=8
 print('PASS: notebook code/output preservation, selected interpretations, 12 final results, 30 successful trials, settings, figures and report data')

@@ -1,8 +1,8 @@
 {
   "authority": "report_source/final_professor_edited.docx",
-  "sha256": "8dc4329169e1fdf97ab1c650a8eff1744d090fda710e7d68a2fc29c7f667d8b2",
+  "sha256": "2d63eae45d810920a09b57ecf71e27bf7cee6d882f7e8fae20a65a104cf1e9ab",
   "original_filename": "PBL통합_5조_교수님용_핵심보고서_2페이지.docx",
-  "references": 8,
+  "references": 12,
   "reference_links": [
     {
       "number": 1,
@@ -35,10 +35,26 @@
     {
       "number": 8,
       "url": "https://www.jmlr.org/papers/v18/16-558.html"
+    },
+    {
+      "number": 9,
+      "url": "https://www.fhwa.dot.gov/publications/research/operations/21071/21071.pdf"
+    },
+    {
+      "number": 10,
+      "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-08-050.pdf"
+    },
+    {
+      "number": 11,
+      "url": "https://www.fdot.gov/docs/default-source/traffic/doc_library/pdf/nchrp_rpt_672.pdf"
+    },
+    {
+      "number": 12,
+      "url": "https://ops.fhwa.dot.gov/publications/fhwahop20057/ch3.htm"
     }
   ],
-  "policy": "최종 편집 서식을 보존하고 결론을 실제 수치→교통 분야 시사점→활용 가능성→적용 한계로 수정했다.",
+  "policy": "실험 결과와 FHWA·NCHRP 교통 분석 지침을 대조해 실제 업무·도출 가능한 시사점·추가 산출지표·미검증 한계를 구분했다.",
   "pdf_pages": 3,
-  "pdf_rendering": "실험 수치에 근거한 교통 분야 인사이트·활용·한계를 반영한 Word PDF를 시각 검수",
-  "pdf_sha256": "3776564f2a33b956861f476cf3a41b7bbbc5bd7dc7db55fb3d0887f59faf8866"
+  "pdf_rendering": "교통 분야 적용 지침과 실험 결과를 연결한 최종 Word PDF 시각 검수",
+  "pdf_sha256": "9f30d5d3f3843eb9b795bfe59fece9c419a00db6956c170dd78817c658c188bd"
 }

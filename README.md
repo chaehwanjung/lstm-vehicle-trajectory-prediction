@@ -53,7 +53,7 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 
 ## 최종 보고서 기준본
 
-사용자가 직접 최종 편집한 Word 파일을 [상세 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. [교수님용 DOCX 기준본](report_source/final_professor_edited.docx)은 사용자가 편집한 본문·표·페이지 배치를 보존하고 논문을 8편으로 보완한 3페이지 문서다. 자동 빌드는 두 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. JSON과 Markdown은 기준 DOCX의 내용 추출본이다. 코드·실험 수치는 변경하지 않았다.
+사용자가 직접 최종 편집한 Word 파일을 [상세 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. [교수님용 DOCX 기준본](report_source/final_professor_edited.docx)은 사용자가 편집한 본문·표·페이지 배치를 보존하고 예측모형·탐색 논문8편과 교통 적용 지침4건을 포함한 3페이지 문서다. 자동 빌드는 두 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. JSON과 Markdown은 기준 DOCX의 내용 추출본이다. 코드·실험 수치는 변경하지 않았다.
 
 ## 해석 범위
 
@@ -61,3 +61,5 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 
 이번 변경은 코드 실행문·기존 출력·모델·성능 수치를 보존한 설명 보강이다. [보존 확인 기록](results/interpretation_integrity.json)에 코드 셀 전체의 해시를 저장하고 자동 검사한다. 과제① 부트스트랩에는 실행 출력과 실행 설명이 일치하지 않아 양의 신뢰구간이라는 기존 문장을 미확인 상태로 정정했다. 해당 구간은 실험 결과나 통계적 우월성 근거로 사용하지 않는다.
 
+
+최종 활용 해석은 FHWA의 차량추종·차로 변경 보정, SSAM의 상충지표, NCHRP의 회전교차로 간격 분석과 실제 실험 결과를 연결한다. 해당 지표의 후속 계산과 이미 확인한 결과를 구분한다.
