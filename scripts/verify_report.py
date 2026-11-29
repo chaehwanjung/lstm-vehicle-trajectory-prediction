@@ -4,13 +4,42 @@ import ast,csv,json,math,hashlib,re
 R=Path(__file__).resolve().parents[1]
 def rows(path):
  with path.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
-final=rows(R/'results/pbl2_original/test_results.csv')
+baseline=rows(R/'results/pbl2_original/test_results.csv')
+final=rows(R/'results/pbl2_E55/results/test_results.csv')
 assert len(final)==12 and len({r['experiment'] for r in final})==12
 assert {(r['dataset'],int(r['history_seconds']),int(r['future_seconds'])) for r in final}=={(d,h,f) for d in ['US101','I80','CitySim'] for h in [3,5] for f in [3,5]}
 assert all(int(r['test_vehicles'])==40 for r in final)
 for r in final:
  for k in ['MAE_m_course','RMSE_m_course','NLL_feet','CV_RMSE_m_course']:assert math.isfinite(float(r[k]))
 assert sum(float(r['RMSE_m_course'])<float(r['CV_RMSE_m_course']) for r in final)==1
+supplement=R/'results/pbl2_E55'
+extension=json.loads((supplement/'extension_plan.json').read_text(encoding='utf-8'))
+assert extension['training']['pretrain_epochs']==5 and extension['training']['main_epochs']==50
+assert hashlib.sha256(json.dumps({k:v for k,v in extension.items() if k!='fingerprint'},sort_keys=True,default=str).encode()).hexdigest()==extension['fingerprint']
+decisions=json.loads((supplement/'decisions/selection_locked.json').read_text(encoding='utf-8'))
+assert decisions['plan_fingerprint']==extension['fingerprint']
+assert [x['experiments'] for x in decisions['families']]==[['US101_H3_F5','I80_H3_F5'],['CitySim_H5_F3']]
+old_by_exp={r['experiment']:r for r in baseline}
+for r in final:
+ exp=r['experiment'];history=rows(supplement/'experiments'/exp/'history.csv')
+ assert [int(x['epoch']) for x in history]==list(range(1,56))
+ assert sum(x['phase']=='pretrain' for x in history)==5
+ original_history=rows(R/'results/pbl2_original/histories'/(exp+'.csv'))
+ for x,y in zip(original_history,history[:25]):
+  assert x['phase']==y['phase'] and int(x['epoch'])==int(y['epoch'])
+  for k in ['train_loss','val_loss','seconds']:assert math.isclose(float(x[k]),float(y[k]),rel_tol=1e-12)
+ per=rows(supplement/'experiments'/exp/'test_metrics_by_time.csv')
+ assert len({int(x['count']) for x in per})==1
+ assert int(per[0]['count'])==int(r['test_anchors'])
+ for target,col in [('MAE_m_course','mae_m'),('RMSE_m_course','rmse_m'),('NLL_feet','nll_feet'),('CV_RMSE_m_course','cv_rmse_m')]:
+  assert math.isclose(float(r[target]),sum(float(x[col]) for x in per)/len(per),rel_tol=1e-12)
+  before=float(old_by_exp[exp][target]);after=float(r[target])
+  if r['dataset']!='CitySim':assert math.isclose(before,after,rel_tol=1e-12)
+  elif target!='CV_RMSE_m_course':assert after<before
+common=rows(supplement/'results/same_time_future_comparison.csv')
+assert len(common)==18
+assert all(float(x['F5-F3_rmse_m'])<0 for x in common if x['자료']!='CitySim')
+assert all(float(x['F5-F3_rmse_m'])>0 for x in common if x['자료']=='CitySim')
 selection=json.loads((R/'results/pbl2_original/final_protocol.json').read_text(encoding='utf-8'))
 assert selection['winner']['recipe_id']=='R03'
 assert selection['winner']['learning_rate']==.002 and selection['winner']['batch_size']==64

@@ -37,7 +37,7 @@ python scripts/verify_report.py
 python scripts/build_report.py
 ```
 
-Word와 Markdown 보고서를 생성한다. GitHub Actions는 동일 명령 후 LibreOffice로 두 보고서를 PDF로 변환하고 결과물을 artifact로 보관한다. 모델 학습이나 시험 재평가는 실행하지 않는다. 공개 보고서의 수치·그림과 근거 파일이 일치하는지도 검사한다.
+Word와 Markdown 보고서를 생성한다. GitHub Actions는 동일 명령 후 LibreOffice로 두 보고서를 PDF로 변환하고 결과물을 artifact로 보관한다. 모델 학습이나 시험 재평가는 실행하지 않는다. 공개 보고서의 수치·그림과 근거 파일이 일치하는지,55에폭 로그의 첫25에폭이 원본과 같은지도 검사한다.
 
 Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에는 LibreOffice와 한국어 글꼴이 필요하며 상세한 명령은 workflow에 있다.
 
@@ -49,11 +49,11 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 
 수업의 기본 LSTM 및 Deo·Trivedi의 CSP-LSTM 구조를 기준으로 했다. CitySim 진입·진출 매핑은 원본의 시간 방향으로 점검해 수정했다. Random Search와 단계적 예산 분리의 개념을 참고했지만 Hyperband 구현은 아니다. 예측모형 연구5편 비교와 참고문헌은 통합 보고서에 수록했다.
 
-수치 설정별 값·출처·선택 이유·한계 60개 항목은 [설정 근거표](results/numerical_settings_rationale.csv)와 상세 보고서 부록 C에 정리했다. 문헌 기준값, 자체 계산 예산, 검증 선택값을 구분하며 전수 탐색이나 전역 최적성을 주장하지 않는다.
+수치 설정별 값·출처·선택 이유·한계 63개 항목은 [설정 근거표](results/numerical_settings_rationale.csv)와 상세 보고서 부록 C에 정리했다. 문헌 기준값, 자체 계산 예산, 검증 선택값을 구분하며 전수 탐색이나 전역 최적성을 주장하지 않는다.
 
 ## 최종 보고서 기준본
 
-사용자가 직접 최종 편집한 Word 파일을 [상세 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. [요약 보고서 DOCX 기준본](report_source/final_summary_edited.docx)은 사용자가 편집한 본문·표·페이지 배치를 보존하고 사용자가 수정한 핵심 인사이트 및 한계와 참고문헌 8편을 포함한 4페이지 문서다. 자동 빌드는 두 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. JSON과 Markdown은 기준 DOCX의 내용 추출본이다. 코드·실험 수치는 변경하지 않았다.
+사용자가 직접 최종 편집한 Word 파일을 [상세 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. [요약 보고서 DOCX 기준본](report_source/final_summary_edited.docx)은 사용자가 편집한 본문·표·페이지 배치를 보존하고 사용자가 수정한 핵심 인사이트 및 한계와 참고문헌 8편을 포함한 4페이지 문서다. 자동 빌드는 두 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. JSON과 Markdown은 기준 DOCX의 내용 추출본이다. 과제①과 기존25에폭 노트북의 코드·출력을 보존하고, 과제② 최종 표·해석은55에폭 보완 결과로 갱신했다.
 
 ## 해석 범위
 
@@ -74,3 +74,17 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 - [저장소 전체 파일 점검 기록](results/repository_inventory.json)
 
 보고서 수정은 저장된 실험 코드와 출력에 영향을 주지 않는다. 자동 빌드는 노트북 코드·출력 보존, 12조건 결과, 탐색 30건 및 문서 기준본을 검사한다.
+
+## 최신 과제② 결과는55에폭 보완본
+
+최종학습은 사전5＋본50＝총55에폭이다. 기존25에폭에서30을추가했으며, 구조·학습률·배치·분할·seed를유지했다. 고속도로8조건은기존best가유지됐고 CitySim4조건은갱신됐다. 기존시험자료를이미본뒤의사후보완이며새독립시험이아니다.
+
+- [55에폭 실행 완료 Colab 노트북](notebooks/03_csp_lstm_55epoch_supplement.ipynb): Drive에서내려받은실제실행출력·학습곡선·평가표를포함한다. 시험표를공유ZIP과대조했으며코드·출력은보존했다.
+- [최종12조건 시험표](results/pbl2_E55/results/test_results.csv) · [검증표](results/pbl2_E55/results/validation_results.csv)
+- [동일1·2·3초 비교](results/pbl2_E55/results/same_time_future_comparison.csv) · [수렴점검](results/pbl2_E55/results/convergence_audit.csv)
+- [대표설정 고정기록](results/pbl2_E55/decisions/selection_locked.json): 고속도로H3/F5, 회전교차로H5/F3. 실제가중치는US101·I80·CitySim별3개다.
+- [공유ZIP 대조검사](results/pbl2_E55/verified_evidence.json) · [55에폭 결과자료 다운로드](https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/tag/team5-e55-supplement-20261130)
+
+`results/pbl2_original`과 노트북02는기존25에폭기록을보존한다. 최신결과는`results/pbl2_E55`와상세·요약보고서를따른다.55에폭가중치·optimizer·개별예측배열은공유ZIP에없고 Drive/team5_v3_E55에보관한다.
+
+동일시점RMSE는고속도로의12개비교에서F5출력모델이낮고 CitySim의6개비교에서는F3모델이낮았다. 전체구간평균의증가만으로가까운미래의정확도를단정하지않는다. 일정속도보다기본RMSE가낮은조건은여전히1/12이다.

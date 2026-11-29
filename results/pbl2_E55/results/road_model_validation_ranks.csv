@@ -1,0 +1,5 @@
+﻿도로유형,history_seconds,NLL_feet_rank,RMSE_m_course_rank,MAE_m_course_rank
+highway,3,1.0,1.0,1.0
+highway,5,2.0,2.0,2.0
+roundabout,5,1.0,1.0,1.0
+roundabout,3,2.0,2.0,2.0

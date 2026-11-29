@@ -1,6 +1,6 @@
 {
   "authority": "report_source/final_summary_edited.docx",
-  "sha256": "34a5072e35fe1a8de355d30e611db4ac6e70cc4c6a3f9527a2dd2c96db30d4ad",
+  "sha256": "fd07889bf3d88d81012e0ba8f13c647e84c818ebfa745f4fe39c4231d7e23d3f",
   "original_filename": "PBL통합_5조_요약보고서.docx",
   "references": 8,
   "reference_links": [
@@ -37,8 +37,10 @@
       "url": "https://www.jmlr.org/papers/v18/16-558.html"
     }
   ],
-  "policy": "사용자가 수정한 핵심 인사이트 및 한계와 문단·표·참고문헌을 보존하고 제목을 요약 보고서로 통일했다.",
-  "pdf_pages": 4,
-  "pdf_rendering": "사용자가 직접 편집한 요약 보고서를 Word에서 PDF로 변환하고 전 페이지 시각 검수",
-  "pdf_sha256": "9b9f447a3edb9087207b89e37c3cba883b8d36948dce8e88aa72b31669ea24d3"
+  "policy": "사용자 편집 서식을 유지하며55에폭 보완 ZIP의 실제 결과·동일시점 비교·사후보완 한계를 반영했다.",
+  "pdf_rendering": "55에폭 실제 ZIP 반영 후 Word PDF 전 페이지 시각 검수",
+  "tables": 2,
+  "figures": 0,
+  "pdf_sha256": "4be1dc346193523a4c30fa14c1f7838f7387a3bf616b37cc99dd237f2418b4b2",
+  "pdf_pages": 4
 }

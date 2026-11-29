@@ -21,3 +21,9 @@
 3. 결과 확인만 할 때는 노트북의 전체 실행이나 모델 학습을 시작하지 않는다.
 4. 과제②를 다시 실행하려면 원본 ZIP의 `PBL2_data`를 Drive의 MyDrive 아래에 놓고, 전체 실행 결과를 별도의 결과 폴더에 복원한 뒤 설정 경로를 맞춘다. 기존 시험 결과를 보고 다시 튜닝하지 않는다.
 5. `*.pkl`, `*.pickle`, PyTorch 체크포인트는 신뢰하는 본 프로젝트 파일만 연다.
+
+## 최신55에폭 공유 결과
+
+[55에폭 보완 ZIP 다운로드](https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/tag/team5-e55-supplement-20261130)
+
+PBL2_Team5_E55_feedback.zip은12조건55에폭이력·검증/시험지표·선정·그림을포함한다. 기존전체실행ZIP은25에폭보관본이며둘을혼동하지않는다.55에폭best/last가중치와개별예측배열은Drive의team5_v3_E55에계속보관해야한다.

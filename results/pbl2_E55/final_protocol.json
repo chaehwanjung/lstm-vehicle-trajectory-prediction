@@ -1,0 +1,60 @@
+{
+  "version": "team5-csp-v2.0",
+  "winner": {
+    "recipe_id": "R03",
+    "profile": "paper",
+    "architecture": {
+      "encoder_size": 64,
+      "decoder_size": 128,
+      "input_embedding_size": 32,
+      "dyn_embedding_size": 32,
+      "soc_conv_depth": 64,
+      "conv_3x1_depth": 16,
+      "dropout": 0.0
+    },
+    "learning_rate": 0.002,
+    "batch_size": 64
+  },
+  "confirmation_seeds": [
+    42,
+    123
+  ],
+  "ranking": [
+    {
+      "recipe_id": "R03",
+      "mean_nll_rank": 1.0,
+      "mean_rmse_rank": 1.0,
+      "mean_mae_rank": 1.0,
+      "parameters": 194954.0,
+      "completed_blocks": 6
+    },
+    {
+      "recipe_id": "R01",
+      "mean_nll_rank": 2.3333333333333335,
+      "mean_rmse_rank": 2.0,
+      "mean_mae_rank": 2.0,
+      "parameters": 194954.0,
+      "completed_blocks": 6
+    },
+    {
+      "recipe_id": "R02",
+      "mean_nll_rank": 2.6666666666666665,
+      "mean_rmse_rank": 3.0,
+      "mean_mae_rank": 3.0,
+      "parameters": 194954.0,
+      "completed_blocks": 6
+    }
+  ],
+  "training": {
+    "seed": 42,
+    "learning_rate": 0.002,
+    "batch_size": 64,
+    "pretrain_epochs": 5,
+    "main_epochs": 50
+  },
+  "search_fingerprint": "740a3af1ba8511f46ba409fe0c716d69aa90ad7d06d8979b8e77659f44a16bcc",
+  "data_fingerprint": "a095aa748c7ac1e4dbd14e0da5db74e12902e1fba315aa8d5e43f41886519eab",
+  "selection_basis": "기존 검증 선택 R03 유지; 학습길이만50으로 보완. 기존 시험 개방 이력 유지.",
+  "extension_plan_fingerprint": "7498f7e0cd0236360c3b115ddd9f55c9e382f2710c2c80bf83f5e1cb4e36eff6",
+  "fingerprint": "83b1a0f350677c6cba9acb38e290271ca37c3d463843f00e685719035bb031ca"
+}

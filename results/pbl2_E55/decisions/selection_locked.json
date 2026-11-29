@@ -1,0 +1,35 @@
+{
+  "plan_fingerprint": "7498f7e0cd0236360c3b115ddd9f55c9e382f2710c2c80bf83f5e1cb4e36eff6",
+  "families": [
+    {
+      "road_family": "highway",
+      "history_seconds": 3,
+      "future_seconds": 5,
+      "experiments": [
+        "US101_H3_F5",
+        "I80_H3_F5"
+      ],
+      "weight_files": [
+        "experiments/US101_H3_F5/best.pt",
+        "experiments/I80_H3_F5/best.pt"
+      ],
+      "basis": "고정 예측시간 내 데이터별 검증 NLL 순위 동일가중; 동률 RMSE·MAE 순위",
+      "note": "두 도로 유형의 대표 설정. 고속도로 가중치는 US101/I80 각각이며 물리적 파일은 총3개."
+    },
+    {
+      "road_family": "roundabout",
+      "history_seconds": 5,
+      "future_seconds": 3,
+      "experiments": [
+        "CitySim_H5_F3"
+      ],
+      "weight_files": [
+        "experiments/CitySim_H5_F3/best.pt"
+      ],
+      "basis": "고정 예측시간 내 데이터별 검증 NLL 순위 동일가중; 동률 RMSE·MAE 순위",
+      "note": "두 도로 유형의 대표 설정. 고속도로 가중치는 US101/I80 각각이며 물리적 파일은 총3개."
+    }
+  ],
+  "test_use": "기존 시험을 이미 본 사후 보완이며 시험 결과로 선정하지 않음",
+  "two_model_wording": "과제의 최종2개는 여기서 두 도로 유형의 대표 설정으로 제시. 가중치 정확히2개 요구 여부는 별도 확인 필요."
+}

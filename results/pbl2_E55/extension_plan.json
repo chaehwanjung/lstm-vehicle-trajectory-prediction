@@ -1,0 +1,44 @@
+{
+  "source_directory": "/content/drive/MyDrive/PBL2_results/team5_v2",
+  "source_selection_fingerprint": "aafc4531652252b3eb79a902e72b3b787f7e49aa7497e13c9c4ad635fce74b93",
+  "source_data_fingerprint": "a095aa748c7ac1e4dbd14e0da5db74e12902e1fba315aa8d5e43f41886519eab",
+  "architecture": {
+    "encoder_size": 64,
+    "decoder_size": 128,
+    "input_embedding_size": 32,
+    "dyn_embedding_size": 32,
+    "soc_conv_depth": 64,
+    "conv_3x1_depth": 16,
+    "dropout": 0.0
+  },
+  "training": {
+    "seed": 42,
+    "learning_rate": 0.002,
+    "batch_size": 64,
+    "pretrain_epochs": 5,
+    "main_epochs": 50
+  },
+  "purpose_horizons": {
+    "highway": 5,
+    "roundabout": 3
+  },
+  "purpose_reason": "고속도로는 긴 미래 5초, 회전교차로는 단기 3초를 대표 결과로 제시하고, 가까운 같은 시점의 정확도를 함께 검토한다. 안전성 입증이나 최적 예측시간 주장이 아니다.",
+  "selection_policy": "도로별 고정 미래 길이에서 검증 NLL 순위, RMSE 순위, MAE 순위 순. 고속도로 두 자료 동일 가중.",
+  "reason": "최소 50에폭 주석을 보수적으로 반영하고 기존 학습의 수렴 상태를 추가 확인한다.",
+  "test_status": "기존 시험 결과를 이미 확인한 사후 보완. 독립 재현·새로운 일반화 증거 아님.",
+  "source_configs": {
+    "US101_H3_F3": "b37096cf1596ea1226d21ac43b362b09f9cf604e0dee30b0b419ae04ed6962ea",
+    "US101_H3_F5": "d80bfdbd8f03ec43201487985ec1ff205eafb281bd910cdf427325d7eda08ae8",
+    "US101_H5_F3": "9404ed34009ceb3bd68f39672dd03c858ef5e260a30bcadf9a79dc95ef07f83d",
+    "US101_H5_F5": "bfdad74863f5104df76bf982c1e16ac52189873500d0fca5a497157800256f0e",
+    "I80_H3_F3": "33a43b1fbaa9912bc04b3eaa2a09ae3b53bf1e09404841a309d3bba934fb4aa2",
+    "I80_H3_F5": "4e1351a059946087018eff4f42b1c7da99894dccc43d7eae909386d0afaf93fd",
+    "I80_H5_F3": "82a83d3c0a9e5d4933cc255fb91830a312bf1acd89315f0e96b3e18bed738637",
+    "I80_H5_F5": "004c1f56c67b7c00a6ffe1f4ab3406d02f6f55844f50c4b9dbcfe9befe86d579",
+    "CitySim_H3_F3": "2849ba77cdb01aefafe42344adf35742921f7e9bb5dacf857aa0c02eae21dfc0",
+    "CitySim_H3_F5": "828b78f88ae41d8572b005204b5f3fc7263f18a023d00e0cb081d688f73fcf78",
+    "CitySim_H5_F3": "aba419a0c016ebcffc893b0c7e690dd85e109df293260c0ebbcaddb7fb011fe4",
+    "CitySim_H5_F5": "872acd5eb429a673cb5e8a7b2c4d15bbbb0ba4c63595ea3d23066ceadd40d71f"
+  },
+  "fingerprint": "7498f7e0cd0236360c3b115ddd9f55c9e382f2710c2c80bf83f5e1cb4e36eff6"
+}

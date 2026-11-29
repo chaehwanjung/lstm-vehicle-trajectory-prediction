@@ -18,6 +18,13 @@
       "bytes": 185209701,
       "sha256": "87c6d6263e60c1d54e534d4e28fa00f0cf0803aec7a13d8e67a09c7967d3fcd3",
       "download_url": "https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/download/team5-evidence-20261129/PBL2_Team5_source_data.zip"
+    },
+    {
+      "name": "PBL2_Team5_E55_feedback.zip",
+      "bytes": 1146934,
+      "sha256": "f9b5536f86614243bf779d77f5faa80335a0fdcab6035109089f9e7c1fbd0de8",
+      "download_url": "https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/download/team5-e55-supplement-20261130/PBL2_Team5_E55_feedback.zip",
+      "scope": "55에폭 이력·검증/시험CSV·선정·그림. 가중치와 개별예측 배열은 미포함."
     }
   ],
   "source_files": [
@@ -49,5 +56,6 @@
   "pbl2_result_entries": 443,
   "pbl2_best_weights": 42,
   "pbl2_last_checkpoints": 42,
-  "pbl1_training_weights": "현재 로컬에서 확인하지 못함. 노트북 저장 출력과 기존 Drive 실행 폴더는 구분한다."
+  "pbl1_training_weights": "현재 로컬에서 확인하지 못함. 노트북 저장 출력과 기존 Drive 실행 폴더는 구분한다.",
+  "supplement_release_tag": "team5-e55-supplement-20261130"
 }

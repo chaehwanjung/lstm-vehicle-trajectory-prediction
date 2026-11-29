@@ -1,0 +1,17 @@
+{
+  "source_zip_sha256": "f9b5536f86614243bf779d77f5faa80335a0fdcab6035109089f9e7c1fbd0de8",
+  "conditions": 12,
+  "completed_total_epochs": 55,
+  "preserved_initial_history_epochs": 25,
+  "additional_epochs_each": 30,
+  "best_model_updated": 4,
+  "highway_metrics_unchanged": 8,
+  "same_time_comparison_rows": 18,
+  "constant_support_by_time": true,
+  "csv_aggregates_recomputed": true,
+  "weights_in_feedback_zip": false,
+  "independent_new_test": false,
+  "executed_notebook_drive_id": "1S-qcf8KffnrEBGyU86zCfCDrM3XLi0hE",
+  "executed_notebook_test_table_matches": true,
+  "executed_notebook_code_outputs_preserved": true
+}

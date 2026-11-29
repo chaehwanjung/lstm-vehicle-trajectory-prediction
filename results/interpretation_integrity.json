@@ -29,6 +29,13 @@
         49,
         51
       ]
+    },
+    {
+      "notebook": "03_csp_lstm_55epoch_supplement.ipynb",
+      "code_cells": 15,
+      "code_and_output_sha256": "50c38712042e3b549618f18e190255945c30480f8e098d767dac1bcdc9f45470",
+      "interpretation_cells": 0,
+      "interpreted_original_code_indices": []
     }
   ],
   "bootstrap_interval_status": "과제① 저장 실행 출력 미확인으로 관찰 결론에서 제외",
