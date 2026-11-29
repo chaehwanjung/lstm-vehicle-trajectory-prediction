@@ -26,7 +26,7 @@ def build(source='report_blocks.json',basename='integrated_report'):
   st=doc.styles[name];st.font.size=Pt(size);st.font.bold=True;st.paragraph_format.keep_with_next=True
   st.paragraph_format.space_before=Pt(13 if name!='Title' else 0);st.paragraph_format.space_after=Pt(7)
  doc.styles['Caption'].font.size=Pt(9)
- if basename=='professor_brief':
+ if basename=='summary_report':
   sec.top_margin=Cm(1.6);sec.bottom_margin=Cm(1.6)
   st=doc.styles['Normal'];st.font.size=Pt(10);st.paragraph_format.line_spacing=1.1;st.paragraph_format.space_after=Pt(5)
   doc.styles['Title'].font.size=Pt(17)
@@ -94,7 +94,7 @@ def build(source='report_blocks.json',basename='integrated_report'):
   if p._p.pPr is not None:
    for e in list(p._p.pPr.findall(qn('w:pBdr'))):p._p.pPr.remove(e)
  out=ROOT/'reports';out.mkdir(exist_ok=True)
- authority=ROOT/'report_source'/('final_author_edited.docx' if basename=='integrated_report' else 'final_professor_edited.docx')
+ authority=ROOT/'report_source'/('final_author_edited.docx' if basename=='integrated_report' else 'final_summary_edited.docx')
  if authority.exists():
   # 사용자 최종 편집본은 재조판하지 않고 파일 전체를 그대로 배포한다.
   shutil.copyfile(authority,out/(basename+'.docx'))
@@ -104,4 +104,4 @@ def build(source='report_blocks.json',basename='integrated_report'):
  print('Built report:',len(blocks),'blocks;',table_no,'tables;',fig_no,'figures')
 if __name__=='__main__':
  build()
- build('professor_brief_blocks.json','professor_brief')
+ build('summary_report_blocks.json','summary_report')

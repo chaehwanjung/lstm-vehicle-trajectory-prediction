@@ -26,7 +26,7 @@ for path in (R/'notebooks').glob('*.ipynb'):
    if not any(s.lstrip().startswith(('%','!')) for s in source.splitlines()):ast.parse(source)
   assert not any(o.get('output_type')=='error' for o in c.get('outputs',[])),path
 for path in (R/'src').glob('*.py'):ast.parse(path.read_text(encoding='utf-8-sig'))
-for name in ['report_blocks.json','professor_brief_blocks.json']:
+for name in ['report_blocks.json','summary_report_blocks.json']:
  blocks=json.loads((R/'report_source'/name).read_text(encoding='utf-8'))
  for b in blocks:
   if b['type']=='figure':assert (R/b['path']).is_file(),b['path']
@@ -56,14 +56,14 @@ for record in integrity['notebooks']:
  assert len(annotations)==record['interpretation_cells']
  assert sorted(c['metadata']['original_cell_index'] for c in annotations)==record['interpreted_original_code_indices']
  assert any(c.get('metadata',{}).get('final_interpretation') for c in nb['cells'])
-brief_manifest=R/'report_source/final_professor_manifest.json'
+brief_manifest=R/'report_source/final_summary_manifest.json'
 if brief_manifest.exists():
  authority=json.loads(brief_manifest.read_text(encoding='utf-8'))
  assert hashlib.sha256((R/authority['authority']).read_bytes()).hexdigest()==authority['sha256']
- assert (R/'reports/professor_brief.docx').read_bytes()==(R/authority['authority']).read_bytes()
+ assert (R/'reports/summary_report.docx').read_bytes()==(R/authority['authority']).read_bytes()
  if 'pdf_sha256' in authority:
-  assert hashlib.sha256((R/'reports/professor_brief.pdf').read_bytes()).hexdigest()==authority['pdf_sha256']
- brief=json.loads((R/'report_source/professor_brief_blocks.json').read_text(encoding='utf-8'))
+  assert hashlib.sha256((R/'reports/summary_report.pdf').read_bytes()).hexdigest()==authority['pdf_sha256']
+ brief=json.loads((R/'report_source/summary_report_blocks.json').read_text(encoding='utf-8'))
  refs=[b for b in brief if re.match(r'^\[\d+\] ',b.get('text',''))]
  assert len(refs)==authority['references'] and len(refs)>=8
 print('PASS: notebook code/output preservation, selected interpretations, 12 final results, 30 successful trials, settings, figures and report data')

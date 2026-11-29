@@ -7,7 +7,7 @@
 ## 보고서
 
 - [상세 통합 보고서 PDF](reports/integrated_report.pdf) · [Word](reports/integrated_report.docx) · [본문](reports/integrated_report.md)
-- [교수님용 핵심 보고서 PDF](reports/professor_brief.pdf) · [Word](reports/professor_brief.docx)
+- [요약 보고서 PDF](reports/summary_report.pdf) · [Word](reports/summary_report.docx)
 - [과제① 기존 상세 보고서](reports/midterm_analysis_report.pdf)
 
 ## 주요 결과
@@ -53,7 +53,7 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 
 ## 최종 보고서 기준본
 
-사용자가 직접 최종 편집한 Word 파일을 [상세 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. [교수님용 DOCX 기준본](report_source/final_professor_edited.docx)은 사용자가 편집한 본문·표·페이지 배치를 보존하고 예측모형·탐색 논문8편과 교통 적용 지침4건을 포함한 3페이지 문서다. 자동 빌드는 두 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. JSON과 Markdown은 기준 DOCX의 내용 추출본이다. 코드·실험 수치는 변경하지 않았다.
+사용자가 직접 최종 편집한 Word 파일을 [상세 DOCX 기준본](report_source/final_author_edited.docx)으로 보관한다. 상세 보고서의 내용·표·그림·서식은 이 파일을 따른다. [요약 보고서 DOCX 기준본](report_source/final_summary_edited.docx)은 사용자가 편집한 본문·표·페이지 배치를 보존하고 예측모형·탐색 논문8편과 교통 적용 지침4건을 포함한 3페이지 문서다. 자동 빌드는 두 기준 DOCX를 그대로 복사하며 기존 생성 서식으로 덮어쓰지 않는다. JSON과 Markdown은 기준 DOCX의 내용 추출본이다. 코드·실험 수치는 변경하지 않았다.
 
 ## 해석 범위
 

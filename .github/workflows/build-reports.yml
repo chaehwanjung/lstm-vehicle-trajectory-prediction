@@ -27,23 +27,23 @@ jobs:
         run: |
           mkdir -p build/pdf
           mkdir -p build/render-check
-          libreoffice -env:UserInstallation=file:///tmp/pbl-report-lo --headless --convert-to pdf --outdir build/render-check reports/integrated_report.docx reports/professor_brief.docx
+          libreoffice -env:UserInstallation=file:///tmp/pbl-report-lo --headless --convert-to pdf --outdir build/render-check reports/integrated_report.docx reports/summary_report.docx
           test -s build/render-check/integrated_report.pdf
-          test -s build/render-check/professor_brief.pdf
+          test -s build/render-check/summary_report.pdf
           # 최종 배포 PDF는 Word에서 검수한 원본을 사용해 사용자 편집 배치를 보존한다.
           cp reports/integrated_report.pdf build/pdf/integrated_report.pdf
-          cp reports/professor_brief.pdf build/pdf/professor_brief.pdf
+          cp reports/summary_report.pdf build/pdf/summary_report.pdf
           test -s build/pdf/integrated_report.pdf
-          test -s build/pdf/professor_brief.pdf
+          test -s build/pdf/summary_report.pdf
       - uses: actions/upload-artifact@v4
         with:
           name: pbl-team5-reports
           path: |
             reports/integrated_report.docx
-            reports/professor_brief.docx
+            reports/summary_report.docx
             reports/integrated_report.md
-            reports/professor_brief.md
+            reports/summary_report.md
             report_source/final_author_manifest.json
-            report_source/final_professor_manifest.json
+            report_source/final_summary_manifest.json
             build/pdf/*.pdf
           retention-days: 90
