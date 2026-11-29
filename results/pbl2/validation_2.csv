@@ -1,0 +1,7 @@
+﻿,experiment,validation_nll_feet,best_epoch
+10,CitySim_H5_F3,5.7412,21
+11,CitySim_H5_F5,7.5195,23
+6,I80_H5_F3,3.3604,8
+5,I80_H3_F5,4.0656,15
+0,US101_H3_F3,3.1222,10
+1,US101_H3_F5,4.1783,10

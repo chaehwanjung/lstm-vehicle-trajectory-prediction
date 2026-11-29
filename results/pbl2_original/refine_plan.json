@@ -1,0 +1,47 @@
+[
+  {
+    "recipe_id": "R01",
+    "profile": "paper",
+    "architecture": {
+      "encoder_size": 64,
+      "decoder_size": 128,
+      "input_embedding_size": 32,
+      "dyn_embedding_size": 32,
+      "soc_conv_depth": 64,
+      "conv_3x1_depth": 16,
+      "dropout": 0.0
+    },
+    "learning_rate": 0.001,
+    "batch_size": 64
+  },
+  {
+    "recipe_id": "R02",
+    "profile": "paper",
+    "architecture": {
+      "encoder_size": 64,
+      "decoder_size": 128,
+      "input_embedding_size": 32,
+      "dyn_embedding_size": 32,
+      "soc_conv_depth": 64,
+      "conv_3x1_depth": 16,
+      "dropout": 0.0
+    },
+    "learning_rate": 0.0005,
+    "batch_size": 64
+  },
+  {
+    "recipe_id": "R03",
+    "profile": "paper",
+    "architecture": {
+      "encoder_size": 64,
+      "decoder_size": 128,
+      "input_embedding_size": 32,
+      "dyn_embedding_size": 32,
+      "soc_conv_depth": 64,
+      "conv_3x1_depth": 16,
+      "dropout": 0.0
+    },
+    "learning_rate": 0.002,
+    "batch_size": 64
+  }
+]

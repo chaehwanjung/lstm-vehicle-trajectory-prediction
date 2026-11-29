@@ -1,0 +1,83 @@
+{
+  "version": "team5-csp-v2.0",
+  "settings": {
+    "n_ego": 200,
+    "anchor_stride_seconds": 1.0,
+    "history_floor_seconds": 6,
+    "seed": 42,
+    "history_seconds": [
+      3,
+      5
+    ],
+    "future_seconds": [
+      3,
+      5
+    ]
+  },
+  "source_files": {
+    "US101": {
+      "name": "trajectories-0805am-0820am.txt",
+      "sha256": "3bae26348f6d8c10ab76df85f52746ee85dea77f65a5d27f19fdfdb2e4d8cc45"
+    },
+    "I80": {
+      "name": "trajectories-0500-0515.txt",
+      "sha256": "ee666ab59ba42d4901d058303720e34848689f5b62697eaa56195bc14519bf9b"
+    },
+    "CitySim": {
+      "name": "RoundaboutA-01.csv",
+      "sha256": "39abcc84284205f6e44e5beac8c0c7bb0cfcb2027dd0fcbc0b23fc82bca0f7a2"
+    }
+  },
+  "reason": "세 데이터에서 차량 200대 확보 가능. 반복 학습의 계산량을 고려해 차량 200대와 시작점 간격 1초를 선택하고, 실습의 최소 과거 6초 조건을 유지한다. CitySim 진입·진출 매핑 수정 후 세 행동 라벨이 모두 확인됐다.",
+  "diagnostic_rows": [
+    {
+      "candidate": "D200_S1_H6",
+      "dataset": "US101",
+      "n_ego": 200,
+      "stride_seconds": 1.0,
+      "history_floor_seconds": 6,
+      "eligible_vehicles": 2017,
+      "available": true,
+      "anchors": 11011,
+      "label1": 10494,
+      "label2": 303,
+      "label3": 214,
+      "nonkeep_percent": 4.695304695304696,
+      "class_dominance_percent": 95.3046953046953,
+      "approx_train_batches_per_epoch_128": 61
+    },
+    {
+      "candidate": "D200_S1_H6",
+      "dataset": "I80",
+      "n_ego": 200,
+      "stride_seconds": 1.0,
+      "history_floor_seconds": 6,
+      "eligible_vehicles": 1836,
+      "available": true,
+      "anchors": 14898,
+      "label1": 14300,
+      "label2": 522,
+      "label3": 76,
+      "nonkeep_percent": 4.013961605584642,
+      "class_dominance_percent": 95.98603839441536,
+      "approx_train_batches_per_epoch_128": 82
+    },
+    {
+      "candidate": "D200_S1_H6",
+      "dataset": "CitySim",
+      "n_ego": 200,
+      "stride_seconds": 1.0,
+      "history_floor_seconds": 6,
+      "eligible_vehicles": 439,
+      "available": true,
+      "anchors": 2059,
+      "label1": 555,
+      "label2": 28,
+      "label3": 1476,
+      "nonkeep_percent": 73.04516755706653,
+      "class_dominance_percent": 71.68528411850413,
+      "approx_train_batches_per_epoch_128": 12
+    }
+  ],
+  "fingerprint": "a095aa748c7ac1e4dbd14e0da5db74e12902e1fba315aa8d5e43f41886519eab"
+}

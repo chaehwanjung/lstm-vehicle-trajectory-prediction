@@ -1,0 +1,41 @@
+name: Build and verify reports
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reports:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install report dependencies
+        run: |
+          python -m pip install -r requirements-report.txt
+          sudo apt-get update
+          sudo apt-get install -y libreoffice-writer fonts-noto-cjk
+      - name: Verify evidence and notebook syntax
+        run: python scripts/verify_report.py
+      - name: Build Word and Markdown reports
+        run: python scripts/build_report.py
+      - name: Render PDFs
+        run: |
+          mkdir -p build/pdf
+          libreoffice -env:UserInstallation=file:///tmp/pbl-report-lo --headless --convert-to pdf --outdir build/pdf reports/integrated_report.docx reports/professor_brief.docx
+          test -s build/pdf/integrated_report.pdf
+          test -s build/pdf/professor_brief.pdf
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pbl-team5-reports
+          path: |
+            reports/integrated_report.docx
+            reports/professor_brief.docx
+            reports/integrated_report.md
+            reports/professor_brief.md
+            build/pdf/*.pdf
+          retention-days: 90

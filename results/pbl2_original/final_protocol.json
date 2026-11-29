@@ -1,0 +1,59 @@
+{
+  "version": "team5-csp-v2.0",
+  "winner": {
+    "recipe_id": "R03",
+    "profile": "paper",
+    "architecture": {
+      "encoder_size": 64,
+      "decoder_size": 128,
+      "input_embedding_size": 32,
+      "dyn_embedding_size": 32,
+      "soc_conv_depth": 64,
+      "conv_3x1_depth": 16,
+      "dropout": 0.0
+    },
+    "learning_rate": 0.002,
+    "batch_size": 64
+  },
+  "confirmation_seeds": [
+    42,
+    123
+  ],
+  "ranking": [
+    {
+      "recipe_id": "R03",
+      "mean_nll_rank": 1.0,
+      "mean_rmse_rank": 1.0,
+      "mean_mae_rank": 1.0,
+      "parameters": 194954.0,
+      "completed_blocks": 6
+    },
+    {
+      "recipe_id": "R01",
+      "mean_nll_rank": 2.3333333333333335,
+      "mean_rmse_rank": 2.0,
+      "mean_mae_rank": 2.0,
+      "parameters": 194954.0,
+      "completed_blocks": 6
+    },
+    {
+      "recipe_id": "R02",
+      "mean_nll_rank": 2.6666666666666665,
+      "mean_rmse_rank": 3.0,
+      "mean_mae_rank": 3.0,
+      "parameters": 194954.0,
+      "completed_blocks": 6
+    }
+  ],
+  "training": {
+    "seed": 42,
+    "learning_rate": 0.002,
+    "batch_size": 64,
+    "pretrain_epochs": 5,
+    "main_epochs": 20
+  },
+  "search_fingerprint": "740a3af1ba8511f46ba409fe0c716d69aa90ad7d06d8979b8e77659f44a16bcc",
+  "data_fingerprint": "a095aa748c7ac1e4dbd14e0da5db74e12902e1fba315aa8d5e43f41886519eab",
+  "selection_basis": "validation-only; H3/F5 representative condition; equal dataset/seed rank weighting; no test access",
+  "fingerprint": "aafc4531652252b3eb79a902e72b3b787f7e49aa7497e13c9c4ad635fce74b93"
+}

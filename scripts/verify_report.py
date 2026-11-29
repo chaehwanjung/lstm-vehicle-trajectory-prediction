@@ -1,0 +1,41 @@
+"""Validate committed evidence and report inputs without importing ML frameworks."""
+from pathlib import Path
+import ast,csv,json,math
+R=Path(__file__).resolve().parents[1]
+def rows(path):
+ with path.open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
+final=rows(R/'results/pbl2_original/test_results.csv')
+assert len(final)==12 and len({r['experiment'] for r in final})==12
+assert {(r['dataset'],int(r['history_seconds']),int(r['future_seconds'])) for r in final}=={(d,h,f) for d in ['US101','I80','CitySim'] for h in [3,5] for f in [3,5]}
+assert all(int(r['test_vehicles'])==40 for r in final)
+for r in final:
+ for k in ['MAE_m_course','RMSE_m_course','NLL_feet','CV_RMSE_m_course']:assert math.isfinite(float(r[k]))
+assert sum(float(r['RMSE_m_course'])<float(r['CV_RMSE_m_course']) for r in final)==1
+selection=json.loads((R/'results/pbl2_original/final_protocol.json').read_text(encoding='utf-8'))
+assert selection['winner']['recipe_id']=='R03'
+assert selection['winner']['learning_rate']==.002 and selection['winner']['batch_size']==64
+assert selection['winner']['architecture']['encoder_size']==64
+for name in ['screen_results.csv','refine_results.csv']:
+ data=rows(R/'results/pbl2_original'/name);assert len(data)==(12 if name.startswith('screen') else 18)
+ assert all(r['status']=='ok' for r in data)
+for path in (R/'notebooks').glob('*.ipynb'):
+ nb=json.loads(path.read_text(encoding='utf-8'));assert nb['cells']
+ for c in nb['cells']:
+  if c['cell_type']=='code':
+   source=''.join(c['source'])
+   if not any(s.lstrip().startswith(('%','!')) for s in source.splitlines()):ast.parse(source)
+  assert not any(o.get('output_type')=='error' for o in c.get('outputs',[])),path
+for path in (R/'src').glob('*.py'):ast.parse(path.read_text(encoding='utf-8-sig'))
+for name in ['report_blocks.json','professor_brief_blocks.json']:
+ blocks=json.loads((R/'report_source'/name).read_text(encoding='utf-8'))
+ for b in blocks:
+  if b['type']=='figure':assert (R/b['path']).is_file(),b['path']
+  if b['type']=='table':assert all(len(row)==len(b['headers']) for row in b['rows'])
+# 보고서12행과원본CSV의표시자릿수가일치하는지검사한다.
+blocks=json.loads((R/'report_source/report_blocks.json').read_text(encoding='utf-8'))
+table=next(b for b in blocks if b.get('title')=='과제② 필수 12조건 최종 시험 결과')
+expected={(r['dataset'],int(r['history_seconds']),int(r['future_seconds'])):r for r in final}
+for row in table['rows']:
+ r=expected[(row[0],int(row[1]),int(row[2]))]
+ for j,k in enumerate(['MAE_m_course','RMSE_m_course','NLL_feet','CV_RMSE_m_course'],3):assert abs(float(row[j])-float(r[k]))<=.000051
+print('PASS: notebooks syntax, 12 final results, 30 successful trials, selected settings, figures and report data')

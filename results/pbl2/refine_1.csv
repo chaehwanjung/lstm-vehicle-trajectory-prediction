@@ -1,0 +1,4 @@
+﻿,recipe_id,profile,learning_rate,batch_size,dropout
+0,R01,paper,0.0010,64,0.0
+1,R02,paper,0.0005,64,0.0
+2,R03,paper,0.0020,64,0.0

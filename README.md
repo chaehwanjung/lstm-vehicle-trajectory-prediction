@@ -1,58 +1,50 @@
-# LSTM 기반 차량 주행궤적 예측
+# LSTM과 공간 상호작용을 이용한 차량 주행궤적 예측
 
-2026학년도 2학기 교통물류데이터과학 및 인공지능 · 5조 · 중간발표 완료
+교통물류데이터과학 및 인공지능 PBL · 5조 정채환·진하영·최형빈·전재현
 
-차량의 과거 위치로 미래 3초·5초의 주행궤적을 예측했다. LSTM 유닛 수와 관측 길이를 바꾼 8개 조건을 비교하고, 일정속도 예측과의 차이 및 오차가 커지는 상황을 분석했다.
+과제①의 기본 LSTM 8조건과 과제②의 Convolutional Social Pooling LSTM 12조건을 비교한 분석이다. 노트북의 실제 표·그림과 과제② 원본 결과 CSV를 근거로 보고서를 작성했다. 공개 자료만으로 모델 재학습을 수행하는 저장소가 아니라, 완료 결과와 보고서 빌드를 재현하는 저장소다.
 
-본인이 기획, 데이터 점검·전처리, 모델 실험, 평가·추가 분석과 보고서 작성을 수행했다.
+## 보고서
 
-## 결과
+- [상세 통합 보고서 PDF](reports/integrated_report.pdf) · [Word](reports/integrated_report.docx) · [본문](reports/integrated_report.md)
+- [교수님용 핵심 보고서 PDF](reports/professor_brief.pdf) · [Word](reports/professor_brief.docx)
+- [과제① 기존 상세 보고서](reports/midterm_analysis_report.pdf)
 
-같은 평가 사례에서 선택한 LSTM의 구간 전체 Ego RMSE는 일정속도 기준보다 3초 예측에서 24.72%, 5초 예측에서 29.26% 낮았다. 가까운 미래의 일부 시점에서는 일정속도 예측이 더 정확했다.
+## 주요 결과
 
-| 예측 구간 | 일정속도 RMSE | LSTM RMSE | 감소율 |
-|---|---:|---:|---:|
-| 3초 | 1.8712 | 1.4088 | 24.72% |
-| 5초 | 3.7144 | 2.6274 | 29.26% |
+과제①은 같은 시간 조건에서128유닛의 정규화 RMSE가 낮았고, 긴 과거의 효과는 일관되지 않았다. 선택한 LSTM의 Ego 원래 좌표 성분 RMSE는 일정속도보다3초24.72%,5초29.26% 낮았다. 학습·시험의 차량·프레임 중첩이 있어 독립 장면 성능으로 주장하지 않는다.
 
-위 지표는 Ego의 원래 좌표 성분 오차다. 아래 8개 실험의 정규화 지표와 구분한다. 학습·평가 사이 동일 차량·프레임 중첩이 있어 독립 주행 장면의 성능을 나타내지는 않는다.
+과제②는 검증 기반1차12건·2차18건 탐색 후 공통 paper 구조·학습률0.002·배치64·dropout0을 선택했다. 최종12조건 중 일정속도보다 기본 RMSE가 낮은 것은1조건뿐이었다. 미래5초에서 오차가 증가했고, 과거3→5초의 효과는 데이터별로 달랐다. 불리한 결과도 포함해 실제 활용의 한계를 설명한다.
 
-![일정속도 기준과 LSTM 비교](assets/constant_velocity_comparison.png)
+과제①·②는 자료·출력 대상·정규화·평가 정의가 다르므로 점수의 직접 향상률로 비교하지 않는다.
 
-## 데이터와 실험
+## 분석 자료
 
-[가로형 워크플로우](https://lucid.app/lucidchart/1d8a4a48-4ec7-4717-a78c-4046ce59b5af/edit)
+- [과제① 노트북](notebooks/01_lstm_trajectory_analysis.ipynb)
+- [과제② 완료 노트북과 한국어 주석](notebooks/02_csp_lstm_trajectory_analysis.ipynb)
+- [과제② 공통 함수와 모델 소스](src/csp_lstm.py)
+- [과제① 결과표](results/model_comparison.csv)
+- [과제② 원본 시험 CSV](results/pbl2_original/test_results.csv)
+- [과제② 선택 설정](results/pbl2_original/final_protocol.json)
+- [실행과 보관 안내](docs/final_reproduction.md)
+- [과제 요구사항 대조](docs/requirements_check.md)
 
-수업에서 제공한 NGSIM US-101 전처리 자료 10,000개 시나리오를 사용했다. 시나리오마다 Ego 1대와 주변 차량 최대 6대의 7초 관측이 있다. 모델 입력은 차량 7대의 x·y 좌표, 시점당 14개 값이다.
+## 보고서 자동 빌드
 
-유닛 64·128 × 과거 1·2초 × 미래 3·5초의 8개 조건을 같은 분할에서 비교했다. 학습 6,800개, 검증 1,200개, 평가 2,000개이며 정규화 기준은 학습 자료에서만 계산했다.
+```bash
+python -m pip install -r requirements-report.txt
+python scripts/verify_report.py
+python scripts/build_report.py
+```
 
-같은 시간 조건에서는 128유닛의 정규화 RMSE가 낮았다. 과거 관측을 1초에서 2초로 늘리는 효과는 일정하지 않았다. 검증 기준으로 3초 예측은 128유닛·과거 2초, 5초 예측은 128유닛·과거 1초 모델을 선택했다.
+Word와 Markdown 보고서를 생성한다. GitHub Actions는 동일 명령 후 LibreOffice로 두 보고서를 PDF로 변환하고 결과물을 artifact로 보관한다. 모델 학습이나 시험 재평가는 실행하지 않는다. 공개 보고서의 수치·그림과 근거 파일이 일치하는지도 검사한다.
 
-![학습·검증 곡선](assets/training_curves.png)
+Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에는 LibreOffice와 한국어 글꼴이 필요하며 상세한 명령은 workflow에 있다.
 
-## 궤적과 오차 분석
+## 원본 보관
 
-예측 시점이 멀어질수록 오차가 증가하는 경향을 확인했다. 차로 ID 변화 집단은 유지 집단보다 8개 모델 모두에서 Ego RMSE가 높았다. 정지 상황에서 실제보다 전진하는 종방향 편향도 관찰했다.
+원본 교통 데이터·학습 가중치·전처리 배열·재개 파일은 Drive와 로컬 전체 실행 ZIP에 별도 보관한다. 과제②는5조 US-101 0805–0820, I-80 0500–0515, 공통 CitySim을 사용했다.0750–0805 원본txt는 실습용으로 최종 과제② 입력을 대체하지 않는다.
 
-![실제·예측 궤적](assets/vehicle_trajectories.png)
+## 방법과 출처
 
-이 그림은 관측 차량 슬롯 수를 기준으로 고른 설명용 사례다. 전체 평가의 대표 정확도를 뜻하지 않는다. [시간·차로 상태별 오차](reports/technical_report.md#오차-분석)도 함께 확인할 수 있다.
-
-## 자료
-
-- [분석 노트북](notebooks/01_lstm_trajectory_analysis.ipynb)
-- [별도 작성한 분석 보고서 PDF · 19쪽](reports/midterm_analysis_report.pdf)
-- [기술보고서 요약](reports/technical_report.md)
-- [8개 실험 결과표](results/model_comparison.csv)
-- [실행 안내](docs/reproduction.md)
-
-기술: Python · TensorFlow/Keras · LSTM · NumPy · pandas · scikit-learn · Matplotlib
-
-## 현재 범위와 다음 단계
-
-기본 LSTM 실험과 중간발표까지 진행했다. 과제②의 NGSIM·CitySim 원자료 분석과 Convolutional Social Pooling LSTM은 후속 과제다.
-
-현재 평가는 고정 무작위 시나리오 분할·단일 학습 기준이다. 평가 시나리오의 94.30%에는 학습에도 등장한 Ego 차량이 포함돼 있고, 같은 차량·프레임 조합도 중첩된다. 기본 7대 지표는 부재 차량의 0 채움값을 포함한다. 차량·시간이 분리된 평가와 존재 차량만의 평가가 필요하다.
-
-원본 데이터와 학습 모델은 포함하지 않았다. 노트북의 코드와 저장된 결과를 정리했으며 이번 업로드 과정에서 재학습하지 않았다. PPT와 발표 슬라이드 PDF는 제외하고 분석 그림과 별도 보고서만 포함했다.
+수업의 기본 LSTM 및 Deo·Trivedi의 CSP-LSTM 구조를 기준으로 했다. CitySim 진입·진출 매핑은 원본의 시간 방향으로 점검해 수정했다. Random Search와 단계적 예산 분리의 개념을 참고했지만 Hyperband 구현은 아니다. 예측모형 연구5편 비교와 참고문헌은 통합 보고서에 수록했다.

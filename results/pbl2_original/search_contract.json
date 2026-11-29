@@ -1,0 +1,92 @@
+{
+  "version": "team5-csp-v2.0",
+  "data_fingerprint": "a095aa748c7ac1e4dbd14e0da5db74e12902e1fba315aa8d5e43f41886519eab",
+  "coarse_candidates": [
+    {
+      "recipe_id": "C01",
+      "profile": "course",
+      "architecture": {
+        "encoder_size": 128,
+        "decoder_size": 128,
+        "input_embedding_size": 64,
+        "dyn_embedding_size": 64,
+        "soc_conv_depth": 128,
+        "conv_3x1_depth": 32,
+        "dropout": 0.3
+      },
+      "learning_rate": 0.001,
+      "batch_size": 128
+    },
+    {
+      "recipe_id": "C02",
+      "profile": "paper",
+      "architecture": {
+        "encoder_size": 64,
+        "decoder_size": 128,
+        "input_embedding_size": 32,
+        "dyn_embedding_size": 32,
+        "soc_conv_depth": 64,
+        "conv_3x1_depth": 16,
+        "dropout": 0.0
+      },
+      "learning_rate": 0.001,
+      "batch_size": 128
+    },
+    {
+      "recipe_id": "C03",
+      "profile": "paper",
+      "architecture": {
+        "encoder_size": 64,
+        "decoder_size": 128,
+        "input_embedding_size": 32,
+        "dyn_embedding_size": 32,
+        "soc_conv_depth": 64,
+        "conv_3x1_depth": 16,
+        "dropout": 0.0
+      },
+      "learning_rate": 0.001,
+      "batch_size": 64
+    },
+    {
+      "recipe_id": "C04",
+      "profile": "course",
+      "architecture": {
+        "encoder_size": 128,
+        "decoder_size": 128,
+        "input_embedding_size": 64,
+        "dyn_embedding_size": 64,
+        "soc_conv_depth": 128,
+        "conv_3x1_depth": 32,
+        "dropout": 0.3
+      },
+      "learning_rate": 0.0003,
+      "batch_size": 128
+    }
+  ],
+  "settings": {
+    "candidate_count": 4,
+    "search_seed": 2026,
+    "screen_seeds": [
+      42
+    ],
+    "refine_seeds": [
+      42,
+      123
+    ],
+    "screen_pretrain_epochs": 5,
+    "screen_main_epochs": 5,
+    "refine_pretrain_epochs": 5,
+    "refine_main_epochs": 20,
+    "refine_candidate_count": 3,
+    "final_budget": {
+      "pretrain_epochs": 5,
+      "main_epochs": 20
+    }
+  },
+  "representative_condition": {
+    "history_seconds": 3,
+    "future_seconds": 5
+  },
+  "selection": "complete recipes only; mean dataset/seed NLL rank, RMSE rank, MAE rank, parameter count",
+  "fingerprint": "740a3af1ba8511f46ba409fe0c716d69aa90ad7d06d8979b8e77659f44a16bcc"
+}

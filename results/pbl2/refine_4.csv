@@ -1,0 +1,4 @@
+﻿,recipe_id,mean_nll_rank,mean_rmse_rank,mean_mae_rank,parameters,completed_blocks
+0,R03,1.000000,1.0,1.0,194954.0,6
+1,R01,2.333333,2.0,2.0,194954.0,6
+2,R02,2.666667,3.0,3.0,194954.0,6
