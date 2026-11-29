@@ -1,9 +1,17 @@
-# 자료 구성
+# 과제①·② 자료 구성
 
-- `PBL1_analysis.ipynb`: 모델·평가 코드를 보존하고 반복된 설명, 실행 번호, 세션 출력과 일부 행 단위 예제를 정리했다.
-- 학습곡선·7대 궤적·시간별 오차·차로 상태별 오차·일정속도 비교: 노트북에 저장된 PNG에서 추출했다. 새 학습 결과가 아니다.
-- `midterm_analysis_report.pdf`: 별도로 작성한 19쪽 분석 보고서다. 파일명에는 최종 완료로 오해할 표현을 사용하지 않았다.
-- `model_comparison.csv`: 저장 평가표의 8개 정규화 지표를 옮겼다. 재학습해 산출한 표가 아니다.
-- 발표 PPT·슬라이드 PDF, 이전 노트북 백업, 자기소개 문서, 원본 데이터와 학습 모델은 제외했다.
+| 영역 | 경로와 내용 |
+| --- | --- |
+| 실행 노트북 | notebooks/01_lstm_trajectory_analysis.ipynb, notebooks/02_csp_lstm_trajectory_analysis.ipynb |
+| 모델·공통 함수 | 과제①은 노트북 코드 셀, 과제②는 노트북과 src/csp_lstm.py |
+| 결과표 | results의 과제① CSV, results/pbl2 및 pbl2_original의 과제② CSV·설정 |
+| 원본 그림 | assets/pbl1, assets/pbl2 및 기존 assets 그림 |
+| 상세·요약 보고서 | reports/integrated_report.*, reports/summary_report.* |
+| 사용자 편집 기준본 | report_source/final_author_edited.docx, final_summary_edited.docx |
+| 보존 검사 | results/interpretation_integrity.json, scripts/verify_report.py |
+| 전체 파일 목록 | results/repository_inventory.json |
+| 원본 데이터·전체 실행 결과 | docs/archive_downloads.md와 GitHub Releases |
 
-본인이 기획·전처리·실험·평가·보고서 작성을 수행했다. 팀 구성원은 정채환, 전재현, 진하영, 최형빈이다. 개인 역할은 작성자 확인을 반영했다.
+저장된 표·그림은 과거 실제 실행 결과이며 보고서 빌드가 모델 학습이나 시험평가를 다시 수행하지 않는다. 최신 노트북의 코드와 저장 출력은 보존 검사로 대조한다. 과제①의 8조건과 과제②의 12조건은 평가 정의가 다르므로 직접 성능 향상률로 비교하지 않는다.
+
+사용자 편집 요약 보고서는 제목만 요약 보고서로 통일하고 편집 내용·서식을 보존한다. 상세 보고서는 별도 기준본으로 유지한다. 수업 안내는 요구사항 대조 문서 및 보고서 출처에서 확인한다.

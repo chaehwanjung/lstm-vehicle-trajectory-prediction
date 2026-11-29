@@ -1,8 +1,8 @@
 {
   "authority": "report_source/final_summary_edited.docx",
-  "sha256": "8c54286d73de0cdd154b28fb60b2f37e95bb59c42851b8d8bea94fd4f8d4057a",
+  "sha256": "34a5072e35fe1a8de355d30e611db4ac6e70cc4c6a3f9527a2dd2c96db30d4ad",
   "original_filename": "PBL통합_5조_요약보고서.docx",
-  "references": 12,
+  "references": 8,
   "reference_links": [
     {
       "number": 1,
@@ -35,26 +35,10 @@
     {
       "number": 8,
       "url": "https://www.jmlr.org/papers/v18/16-558.html"
-    },
-    {
-      "number": 9,
-      "url": "https://www.fhwa.dot.gov/publications/research/operations/21071/21071.pdf"
-    },
-    {
-      "number": 10,
-      "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-08-050.pdf"
-    },
-    {
-      "number": 11,
-      "url": "https://www.fdot.gov/docs/default-source/traffic/doc_library/pdf/nchrp_rpt_672.pdf"
-    },
-    {
-      "number": 12,
-      "url": "https://ops.fhwa.dot.gov/publications/fhwahop20057/ch3.htm"
     }
   ],
-  "policy": "실험 결과와 FHWA·NCHRP 교통 분석 지침을 대조해 실제 업무·도출 가능한 시사점·추가 산출지표·미검증 한계를 구분했다.",
-  "pdf_pages": 3,
-  "pdf_rendering": "교통 활용 해석을 관련 본문 전체에 맞추고 특성 가공·미수행 검증 범위를 구분한 Word PDF 시각 검수",
-  "pdf_sha256": "ca8194d8fe3bfffbb45942362771bf99c164bda35ed3fef0a5d248428cc652d0"
+  "policy": "사용자가 수정한 핵심 인사이트 및 한계와 문단·표·참고문헌을 보존하고 제목을 요약 보고서로 통일했다.",
+  "pdf_pages": 4,
+  "pdf_rendering": "사용자가 직접 편집한 요약 보고서를 Word에서 PDF로 변환하고 전 페이지 시각 검수",
+  "pdf_sha256": "9b9f447a3edb9087207b89e37c3cba883b8d36948dce8e88aa72b31669ea24d3"
 }

@@ -1,0 +1,53 @@
+{
+  "release_tag": "team5-evidence-20261129",
+  "assets": [
+    {
+      "name": "PBL1_Team5_source_data.zip",
+      "bytes": 182289984,
+      "sha256": "d52a758ee305fb37a5e817152cc34c612cde5768be3ee02a75514a9e978b076e",
+      "download_url": "https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/download/team5-evidence-20261129/PBL1_Team5_source_data.zip"
+    },
+    {
+      "name": "PBL2_Team5_full_results.zip",
+      "bytes": 185001218,
+      "sha256": "a45842c73fa664e5ab69ea373348a01f45539f3a4eb944cb193a087c6e0c65b0",
+      "download_url": "https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/download/team5-evidence-20261129/PBL2_Team5_full_results.zip"
+    },
+    {
+      "name": "PBL2_Team5_source_data.zip",
+      "bytes": 185209701,
+      "sha256": "87c6d6263e60c1d54e534d4e28fa00f0cf0803aec7a13d8e67a09c7967d3fcd3",
+      "download_url": "https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/download/team5-evidence-20261129/PBL2_Team5_source_data.zip"
+    }
+  ],
+  "source_files": [
+    {
+      "archive": "PBL1_Team5_source_data.zip",
+      "path": "PBL1_data/US101_0750_0805_scene(sample).pickle",
+      "bytes": 556640167,
+      "sha256": "b459dbe73a39399c770acbc4cb9346b00d8fe50e7f52747f778ce9750281983b"
+    },
+    {
+      "archive": "PBL2_Team5_source_data.zip",
+      "path": "PBL2_data/US-101/trajectories-0805am-0820am.txt",
+      "bytes": 199239490,
+      "sha256": "3bae26348f6d8c10ab76df85f52746ee85dea77f65a5d27f19fdfdb2e4d8cc45"
+    },
+    {
+      "archive": "PBL2_Team5_source_data.zip",
+      "path": "PBL2_data/I-80/trajectories-0500-0515.txt",
+      "bytes": 220088356,
+      "sha256": "ee666ab59ba42d4901d058303720e34848689f5b62697eaa56195bc14519bf9b"
+    },
+    {
+      "archive": "PBL2_Team5_source_data.zip",
+      "path": "PBL2_data/RoundaboutA-01.csv",
+      "bytes": 206373694,
+      "sha256": "39abcc84284205f6e44e5beac8c0c7bb0cfcb2027dd0fcbc0b23fc82bca0f7a2"
+    }
+  ],
+  "pbl2_result_entries": 443,
+  "pbl2_best_weights": 42,
+  "pbl2_last_checkpoints": 42,
+  "pbl1_training_weights": "현재 로컬에서 확인하지 못함. 노트북 저장 출력과 기존 Drive 실행 폴더는 구분한다."
+}

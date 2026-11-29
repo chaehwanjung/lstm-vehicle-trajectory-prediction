@@ -35,6 +35,8 @@ jobs:
           cp reports/summary_report.pdf build/pdf/summary_report.pdf
           test -s build/pdf/integrated_report.pdf
           test -s build/pdf/summary_report.pdf
+      - name: Index project materials
+        run: python scripts/build_inventory.py
       - uses: actions/upload-artifact@v4
         with:
           name: pbl-team5-reports
@@ -43,6 +45,9 @@ jobs:
             reports/summary_report.docx
             reports/integrated_report.md
             reports/summary_report.md
+            results/repository_inventory.json
+            data/archive_manifest.json
+            docs/archive_downloads.md
             report_source/final_author_manifest.json
             report_source/final_summary_manifest.json
             build/pdf/*.pdf

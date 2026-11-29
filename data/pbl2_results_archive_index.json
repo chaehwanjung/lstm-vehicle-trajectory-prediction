@@ -1,0 +1,2217 @@
+[
+  {
+    "path": "team5_v2/results/validation_selected_models.csv",
+    "bytes": 834,
+    "compressed_bytes": 492
+  },
+  {
+    "path": "team5_v2/environment.json",
+    "bytes": 175,
+    "compressed_bytes": 135
+  },
+  {
+    "path": "team5_v2/design/data_size_diagnostics.png",
+    "bytes": 179925,
+    "compressed_bytes": 179955
+  },
+  {
+    "path": "team5_v2/results/preprocessing_summary.csv",
+    "bytes": 301,
+    "compressed_bytes": 188
+  },
+  {
+    "path": "team5_v2/tuning/screen_results.csv",
+    "bytes": 1529,
+    "compressed_bytes": 641
+  },
+  {
+    "path": "team5_v2/results/validation_results.csv",
+    "bytes": 1543,
+    "compressed_bytes": 825
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/manifest.json",
+    "bytes": 1664,
+    "compressed_bytes": 687
+  },
+  {
+    "path": "team5_v2/results/test_results.csv",
+    "bytes": 1612,
+    "compressed_bytes": 776
+  },
+  {
+    "path": "team5_v2/tuning/refine_results.csv",
+    "bytes": 2210,
+    "compressed_bytes": 862
+  },
+  {
+    "path": "team5_v2/final_protocol.json",
+    "bytes": 1541,
+    "compressed_bytes": 597
+  },
+  {
+    "path": "team5_v2/design/raw_quality.json",
+    "bytes": 1247,
+    "compressed_bytes": 311
+  },
+  {
+    "path": "team5_v2/design/diagnostic_sources.json",
+    "bytes": 421,
+    "compressed_bytes": 249
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/test_metrics_by_time.csv",
+    "bytes": 2260,
+    "compressed_bytes": 1120
+  },
+  {
+    "path": "team5_v2/tuning/refine_stability.csv",
+    "bytes": 1235,
+    "compressed_bytes": 660
+  },
+  {
+    "path": "team5_v2/design/data_candidate_diagnostics.csv",
+    "bytes": 3631,
+    "compressed_bytes": 1551
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/history.csv",
+    "bytes": 1602,
+    "compressed_bytes": 814
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/vehicle_id_mapping.csv",
+    "bytes": 3619,
+    "compressed_bytes": 1831
+  },
+  {
+    "path": "team5_v2/feedback/01_preparation.json",
+    "bytes": 10491,
+    "compressed_bytes": 1677
+  },
+  {
+    "path": "team5_v2/feedback/02_training.json",
+    "bytes": 10421,
+    "compressed_bytes": 2248
+  },
+  {
+    "path": "team5_v2/tuning/search_contract.json",
+    "bytes": 2281,
+    "compressed_bytes": 603
+  },
+  {
+    "path": "team5_v2/design/parameter_rationale.csv",
+    "bytes": 5055,
+    "compressed_bytes": 2570
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/learning_curve.png",
+    "bytes": 89275,
+    "compressed_bytes": 89290
+  },
+  {
+    "path": "team5_v2/tuning/refine_plan.json",
+    "bytes": 996,
+    "compressed_bytes": 195
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/trajectory_example.png",
+    "bytes": 43824,
+    "compressed_bytes": 43834
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/TrainSet_traj.npy",
+    "bytes": 275172,
+    "compressed_bytes": 24732
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/config.json",
+    "bytes": 815,
+    "compressed_bytes": 403
+  },
+  {
+    "path": "team5_v2/test_opened.json",
+    "bytes": 155,
+    "compressed_bytes": 129
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/learning_curve.png",
+    "bytes": 96755,
+    "compressed_bytes": 96770
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/feature_dictionary.csv",
+    "bytes": 536,
+    "compressed_bytes": 232
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/test_errors.png",
+    "bytes": 87802,
+    "compressed_bytes": 87817
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/test_metrics_by_time.csv",
+    "bytes": 2270,
+    "compressed_bytes": 1127
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/ValSet_traj.npy",
+    "bytes": 39044,
+    "compressed_bytes": 3665
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/split_ids.json",
+    "bytes": 1809,
+    "compressed_bytes": 475
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/config.json",
+    "bytes": 815,
+    "compressed_bytes": 400
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/eda.png",
+    "bytes": 99850,
+    "compressed_bytes": 99870
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/test_metrics_by_time.csv",
+    "bytes": 1386,
+    "compressed_bytes": 706
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/history.csv",
+    "bytes": 1605,
+    "compressed_bytes": 812
+  },
+  {
+    "path": "team5_v2/prepared/I80/TrainSet_traj.npy",
+    "bytes": 1963788,
+    "compressed_bytes": 227242
+  },
+  {
+    "path": "team5_v2/results/experiment_conditions.csv",
+    "bytes": 628,
+    "compressed_bytes": 233
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/complete.json",
+    "bytes": 300,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/trajectory_example.png",
+    "bytes": 46390,
+    "compressed_bytes": 46400
+  },
+  {
+    "path": "team5_v2/prepared/I80/eda.png",
+    "bytes": 84809,
+    "compressed_bytes": 84824
+  },
+  {
+    "path": "team5_v2/data_protocol.json",
+    "bytes": 2454,
+    "compressed_bytes": 1020
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/config.json",
+    "bytes": 815,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/prepared/I80/feature_dictionary.csv",
+    "bytes": 536,
+    "compressed_bytes": 232
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 88958,
+    "compressed_bytes": 88973
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/history.csv",
+    "bytes": 1627,
+    "compressed_bytes": 829
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/test_summary.json",
+    "bytes": 343,
+    "compressed_bytes": 217
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/test_errors.png",
+    "bytes": 89941,
+    "compressed_bytes": 89956
+  },
+  {
+    "path": "team5_v2/feedback/03_final_evaluation.json",
+    "bytes": 15158,
+    "compressed_bytes": 3093
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/test_summary.json",
+    "bytes": 339,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/config.json",
+    "bytes": 811,
+    "compressed_bytes": 394
+  },
+  {
+    "path": "team5_v2/prepared/US101/feature_dictionary.csv",
+    "bytes": 536,
+    "compressed_bytes": 232
+  },
+  {
+    "path": "team5_v2/prepared/I80/TestSet_traj.npy",
+    "bytes": 523332,
+    "compressed_bytes": 62336
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/learning_curve.png",
+    "bytes": 86896,
+    "compressed_bytes": 86911
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/test_metrics_by_time.csv",
+    "bytes": 1380,
+    "compressed_bytes": 695
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/test_metrics_by_time.csv",
+    "bytes": 2259,
+    "compressed_bytes": 1115
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/test_errors.png",
+    "bytes": 85610,
+    "compressed_bytes": 85625
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/config.json",
+    "bytes": 821,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/learning_curve.png",
+    "bytes": 88719,
+    "compressed_bytes": 88734
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/trajectory_example.png",
+    "bytes": 43141,
+    "compressed_bytes": 43151
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/complete.json",
+    "bytes": 306,
+    "compressed_bytes": 207
+  },
+  {
+    "path": "team5_v2/prepared/I80/ValSet_traj.npy",
+    "bytes": 314088,
+    "compressed_bytes": 37429
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/test_summary.json",
+    "bytes": 335,
+    "compressed_bytes": 210
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/TestSet_traj.npy",
+    "bytes": 73260,
+    "compressed_bytes": 6767
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/history.csv",
+    "bytes": 1648,
+    "compressed_bytes": 828
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/history.csv",
+    "bytes": 1629,
+    "compressed_bytes": 820
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/test_summary.json",
+    "bytes": 338,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/prepared/I80/vehicle_id_mapping.csv",
+    "bytes": 16746,
+    "compressed_bytes": 7892
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/history.csv",
+    "bytes": 1634,
+    "compressed_bytes": 826
+  },
+  {
+    "path": "team5_v2/prepared/I80/ego_summary.csv",
+    "bytes": 8740,
+    "compressed_bytes": 3895
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/test_metrics_by_time.csv",
+    "bytes": 4408,
+    "compressed_bytes": 2181
+  },
+  {
+    "path": "team5_v2/feedback/02_search.json",
+    "bytes": 22187,
+    "compressed_bytes": 3123
+  },
+  {
+    "path": "team5_v2/prepared/I80/split_ids.json",
+    "bytes": 1939,
+    "compressed_bytes": 538
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/ego_summary.csv",
+    "bytes": 9590,
+    "compressed_bytes": 3705
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/complete.json",
+    "bytes": 298,
+    "compressed_bytes": 201
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 202
+  },
+  {
+    "path": "team5_v2/prepared/I80/manifest.json",
+    "bytes": 1662,
+    "compressed_bytes": 683
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/test_summary.json",
+    "bytes": 343,
+    "compressed_bytes": 217
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 89497,
+    "compressed_bytes": 89512
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/config.json",
+    "bytes": 811,
+    "compressed_bytes": 398
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/test_metrics_by_time.csv",
+    "bytes": 4398,
+    "compressed_bytes": 2171
+  },
+  {
+    "path": "team5_v2/prepared/US101/manifest.json",
+    "bytes": 1663,
+    "compressed_bytes": 691
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 1628,
+    "compressed_bytes": 830
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/learning_curve.png",
+    "bytes": 83364,
+    "compressed_bytes": 83379
+  },
+  {
+    "path": "team5_v2/prepared/US101/eda.png",
+    "bytes": 79291,
+    "compressed_bytes": 79306
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 89004,
+    "compressed_bytes": 89019
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726390
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/test_predictions.npz",
+    "bytes": 341362,
+    "compressed_bytes": 340410
+  },
+  {
+    "path": "team5_v2/prepared/US101/ego_summary.csv",
+    "bytes": 8938,
+    "compressed_bytes": 3671
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 206
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/config.json",
+    "bytes": 819,
+    "compressed_bytes": 399
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/config.json",
+    "bytes": 820,
+    "compressed_bytes": 404
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 209
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/learning_curve.png",
+    "bytes": 86663,
+    "compressed_bytes": 86678
+  },
+  {
+    "path": "team5_v2/prepared/US101/TestSet_traj.npy",
+    "bytes": 397372,
+    "compressed_bytes": 43312
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/trajectory_example.png",
+    "bytes": 42596,
+    "compressed_bytes": 42606
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/history.csv",
+    "bytes": 1625,
+    "compressed_bytes": 831
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/test_predictions.npz",
+    "bytes": 916580,
+    "compressed_bytes": 914366
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/test_summary.json",
+    "bytes": 341,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/prepared/US101/split_ids.json",
+    "bytes": 1952,
+    "compressed_bytes": 535
+  },
+  {
+    "path": "team5_v2/prepared/CitySim/tracks.pkl",
+    "bytes": 9072288,
+    "compressed_bytes": 2035594
+  },
+  {
+    "path": "team5_v2/prepared/US101/TrainSet_traj.npy",
+    "bytes": 1454872,
+    "compressed_bytes": 153115
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/history.csv",
+    "bytes": 1625,
+    "compressed_bytes": 833
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/test_errors.png",
+    "bytes": 83988,
+    "compressed_bytes": 84003
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/test_predictions.npz",
+    "bytes": 852940,
+    "compressed_bytes": 851605
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/test_summary.json",
+    "bytes": 332,
+    "compressed_bytes": 209
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/test_predictions.npz",
+    "bytes": 303239,
+    "compressed_bytes": 302510
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/test_metrics_by_time.csv",
+    "bytes": 2675,
+    "compressed_bytes": 1315
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/config.json",
+    "bytes": 815,
+    "compressed_bytes": 399
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/test_summary.json",
+    "bytes": 334,
+    "compressed_bytes": 212
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/test_summary.json",
+    "bytes": 338,
+    "compressed_bytes": 216
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/config.json",
+    "bytes": 811,
+    "compressed_bytes": 395
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 727109
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 203
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/test_summary.json",
+    "bytes": 339,
+    "compressed_bytes": 211
+  },
+  {
+    "path": "team5_v2/prepared/US101/vehicle_id_mapping.csv",
+    "bytes": 18090,
+    "compressed_bytes": 8612
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/test_metrics_by_time.csv",
+    "bytes": 1376,
+    "compressed_bytes": 699
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/test_predictions.npz",
+    "bytes": 205919,
+    "compressed_bytes": 205398
+  },
+  {
+    "path": "team5_v2/prepared/US101/ValSet_traj.npy",
+    "bytes": 218208,
+    "compressed_bytes": 22971
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/test_metrics_by_time.csv",
+    "bytes": 2266,
+    "compressed_bytes": 1121
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/test_predictions.npz",
+    "bytes": 1008141,
+    "compressed_bytes": 1006805
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/history.csv",
+    "bytes": 1630,
+    "compressed_bytes": 826
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/test_summary.json",
+    "bytes": 340,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/complete.json",
+    "bytes": 306,
+    "compressed_bytes": 208
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/history.csv",
+    "bytes": 1623,
+    "compressed_bytes": 829
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/test_metrics_by_time.csv",
+    "bytes": 2667,
+    "compressed_bytes": 1317
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/trajectory_example.png",
+    "bytes": 48968,
+    "compressed_bytes": 48978
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 725033
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/test_predictions.npz",
+    "bytes": 1156815,
+    "compressed_bytes": 1155540
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/complete.json",
+    "bytes": 302,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726332
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/test_errors.png",
+    "bytes": 90930,
+    "compressed_bytes": 90945
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/learning_curve.png",
+    "bytes": 83184,
+    "compressed_bytes": 83199
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/trajectory_example.png",
+    "bytes": 43645,
+    "compressed_bytes": 43655
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/test_summary.json",
+    "bytes": 335,
+    "compressed_bytes": 212
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/test_metrics_by_time.csv",
+    "bytes": 1383,
+    "compressed_bytes": 701
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/history.csv",
+    "bytes": 1644,
+    "compressed_bytes": 844
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/config.json",
+    "bytes": 811,
+    "compressed_bytes": 399
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/records/I80.json",
+    "bytes": 396,
+    "compressed_bytes": 230
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 204
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/test_predictions.npz",
+    "bytes": 1318766,
+    "compressed_bytes": 1316593
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 725047
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/test_predictions.npz",
+    "bytes": 243389,
+    "compressed_bytes": 242622
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/config.json",
+    "bytes": 820,
+    "compressed_bytes": 402
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724809
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/learning_curve.png",
+    "bytes": 80824,
+    "compressed_bytes": 80839
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/test_errors.png",
+    "bytes": 88862,
+    "compressed_bytes": 88877
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/records/CitySim.json",
+    "bytes": 398,
+    "compressed_bytes": 232
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/records/US101.json",
+    "bytes": 394,
+    "compressed_bytes": 228
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/records/I80.json",
+    "bytes": 395,
+    "compressed_bytes": 228
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/records/CitySim.json",
+    "bytes": 402,
+    "compressed_bytes": 236
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/records/US101.json",
+    "bytes": 397,
+    "compressed_bytes": 228
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/records/CitySim.json",
+    "bytes": 398,
+    "compressed_bytes": 230
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 727324
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/records/I80.json",
+    "bytes": 392,
+    "compressed_bytes": 225
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/records/US101.json",
+    "bytes": 398,
+    "compressed_bytes": 229
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/records/US101.json",
+    "bytes": 401,
+    "compressed_bytes": 234
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/records/CitySim.json",
+    "bytes": 401,
+    "compressed_bytes": 233
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/records/I80.json",
+    "bytes": 397,
+    "compressed_bytes": 229
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/test_predictions.npz",
+    "bytes": 702815,
+    "compressed_bytes": 701420
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 88958,
+    "compressed_bytes": 88973
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/records/US101.json",
+    "bytes": 399,
+    "compressed_bytes": 231
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/records/CitySim.json",
+    "bytes": 401,
+    "compressed_bytes": 235
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/learning_curve.png",
+    "bytes": 93940,
+    "compressed_bytes": 93955
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/records/I80.json",
+    "bytes": 394,
+    "compressed_bytes": 225
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/records/I80.json",
+    "bytes": 396,
+    "compressed_bytes": 230
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/records/CitySim.json",
+    "bytes": 399,
+    "compressed_bytes": 232
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726798
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 335,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/records/I80.json",
+    "bytes": 397,
+    "compressed_bytes": 231
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/records/I80.json",
+    "bytes": 395,
+    "compressed_bytes": 231
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/records/CitySim.json",
+    "bytes": 401,
+    "compressed_bytes": 235
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726337
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726373
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/records/I80.json",
+    "bytes": 395,
+    "compressed_bytes": 228
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/records/CitySim.json",
+    "bytes": 400,
+    "compressed_bytes": 234
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/complete.json",
+    "bytes": 300,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/records/I80.json",
+    "bytes": 395,
+    "compressed_bytes": 231
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/records/US101.json",
+    "bytes": 399,
+    "compressed_bytes": 231
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2207667
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/records/CitySim.json",
+    "bytes": 400,
+    "compressed_bytes": 233
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/records/US101.json",
+    "bytes": 399,
+    "compressed_bytes": 233
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/config.json",
+    "bytes": 815,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/records/US101.json",
+    "bytes": 397,
+    "compressed_bytes": 231
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/records/US101.json",
+    "bytes": 396,
+    "compressed_bytes": 231
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/test_predictions.npz",
+    "bytes": 1108558,
+    "compressed_bytes": 1106376
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726332
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2207678
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/test_predictions.npz",
+    "bytes": 1507958,
+    "compressed_bytes": 1505943
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/history.csv",
+    "bytes": 1601,
+    "compressed_bytes": 817
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724702
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 86237,
+    "compressed_bytes": 86252
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/records/CitySim.json",
+    "bytes": 400,
+    "compressed_bytes": 230
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2171113
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/records/US101.json",
+    "bytes": 397,
+    "compressed_bytes": 230
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 208
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2263,
+    "compressed_bytes": 1120
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4398,
+    "compressed_bytes": 2162
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 690,
+    "compressed_bytes": 381
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 89497,
+    "compressed_bytes": 89512
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 202
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/config.json",
+    "bytes": 819,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 727324
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/config.json",
+    "bytes": 811,
+    "compressed_bytes": 398
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 338,
+    "compressed_bytes": 210
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F3/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2208236
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 206
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4400,
+    "compressed_bytes": 2163
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 100097,
+    "compressed_bytes": 100117
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 332,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2257,
+    "compressed_bytes": 1114
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 338,
+    "compressed_bytes": 213
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2167297
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/history.csv",
+    "bytes": 1628,
+    "compressed_bytes": 821
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/config.json",
+    "bytes": 823,
+    "compressed_bytes": 403
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4405,
+    "compressed_bytes": 2170
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2255,
+    "compressed_bytes": 1122
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 697,
+    "compressed_bytes": 377
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 77739,
+    "compressed_bytes": 77754
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 206
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 338,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726028
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 335,
+    "compressed_bytes": 213
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/config.json",
+    "bytes": 817,
+    "compressed_bytes": 404
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/config.json",
+    "bytes": 822,
+    "compressed_bytes": 405
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 1628,
+    "compressed_bytes": 828
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/history.csv",
+    "bytes": 1606,
+    "compressed_bytes": 818
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 91737,
+    "compressed_bytes": 91752
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 206
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 81669,
+    "compressed_bytes": 81684
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 722594
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 204
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2252,
+    "compressed_bytes": 1119
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 331,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 89004,
+    "compressed_bytes": 89019
+  },
+  {
+    "path": "team5_v2/experiments/I80_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2208729
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/history.csv",
+    "bytes": 1630,
+    "compressed_bytes": 824
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 209
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/config.json",
+    "bytes": 813,
+    "compressed_bytes": 400
+  },
+  {
+    "path": "team5_v2/experiments/US101_H3_F3/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2208598
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/config.json",
+    "bytes": 820,
+    "compressed_bytes": 404
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724809
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 331,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 81042,
+    "compressed_bytes": 81057
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H5_F3/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2167795
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 722501
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/history.csv",
+    "bytes": 687,
+    "compressed_bytes": 379
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724283
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 337,
+    "compressed_bytes": 212
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2208192
+  },
+  {
+    "path": "team5_v2/experiments/US101_H5_F3/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2207858
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2257,
+    "compressed_bytes": 1119
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 304,
+    "compressed_bytes": 207
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 339,
+    "compressed_bytes": 213
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4404,
+    "compressed_bytes": 2175
+  },
+  {
+    "path": "team5_v2/experiments/CitySim_H3_F3/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2170420
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/config.json",
+    "bytes": 810,
+    "compressed_bytes": 397
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 94771,
+    "compressed_bytes": 94786
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/config.json",
+    "bytes": 820,
+    "compressed_bytes": 405
+  },
+  {
+    "path": "team5_v2/prepared/I80/tracks.pkl",
+    "bytes": 49659480,
+    "compressed_bytes": 11837443
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 82962,
+    "compressed_bytes": 82977
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 202
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 1627,
+    "compressed_bytes": 831
+  },
+  {
+    "path": "team5_v2/prepared/US101/tracks.pkl",
+    "bytes": 44966540,
+    "compressed_bytes": 10257544
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 1819569,
+    "compressed_bytes": 1671544
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 5474777,
+    "compressed_bytes": 5066626
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 334,
+    "compressed_bytes": 213
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/history.csv",
+    "bytes": 677,
+    "compressed_bytes": 373
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/config.json",
+    "bytes": 820,
+    "compressed_bytes": 406
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4413,
+    "compressed_bytes": 2175
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2267,
+    "compressed_bytes": 1130
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 687,
+    "compressed_bytes": 372
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 86282,
+    "compressed_bytes": 86297
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 202
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724860
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 208
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4409,
+    "compressed_bytes": 2166
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 339,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 333,
+    "compressed_bytes": 216
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 1631,
+    "compressed_bytes": 832
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/config.json",
+    "bytes": 814,
+    "compressed_bytes": 395
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2264,
+    "compressed_bytes": 1124
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 85141,
+    "compressed_bytes": 85156
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/config.json",
+    "bytes": 814,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/history.csv",
+    "bytes": 1610,
+    "compressed_bytes": 824
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/US101_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2207678
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/history.csv",
+    "bytes": 690,
+    "compressed_bytes": 379
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 81166,
+    "compressed_bytes": 81181
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 335,
+    "compressed_bytes": 216
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 84311,
+    "compressed_bytes": 84326
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2159003
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2260,
+    "compressed_bytes": 1120
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/config.json",
+    "bytes": 815,
+    "compressed_bytes": 402
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 331,
+    "compressed_bytes": 213
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/history.csv",
+    "bytes": 686,
+    "compressed_bytes": 380
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/I80_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2208730
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/history.csv",
+    "bytes": 675,
+    "compressed_bytes": 372
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 203
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/config.json",
+    "bytes": 811,
+    "compressed_bytes": 400
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2246,
+    "compressed_bytes": 1119
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 81738,
+    "compressed_bytes": 81753
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/US101_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2194262
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 202
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 338,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 722485
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 723974
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2247,
+    "compressed_bytes": 1127
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 332,
+    "compressed_bytes": 213
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 203
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/config.json",
+    "bytes": 811,
+    "compressed_bytes": 399
+  },
+  {
+    "path": "team5_v2/experiments/I80_H5_F3/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2207356
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2253,
+    "compressed_bytes": 1120
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/config.json",
+    "bytes": 818,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2375129,
+    "compressed_bytes": 2157431
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/history.csv",
+    "bytes": 1633,
+    "compressed_bytes": 832
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/history.csv",
+    "bytes": 678,
+    "compressed_bytes": 372
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 696,
+    "compressed_bytes": 381
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4411,
+    "compressed_bytes": 2166
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 337,
+    "compressed_bytes": 213
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 725829
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 89760,
+    "compressed_bytes": 89775
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 337,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 92100,
+    "compressed_bytes": 92115
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 206
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/config.json",
+    "bytes": 822,
+    "compressed_bytes": 400
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724558
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2263,
+    "compressed_bytes": 1130
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724167
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/history.csv",
+    "bytes": 1627,
+    "compressed_bytes": 821
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 723518
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2250,
+    "compressed_bytes": 1115
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 80907,
+    "compressed_bytes": 80922
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 78023,
+    "compressed_bytes": 78038
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 333,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/config.json",
+    "bytes": 812,
+    "compressed_bytes": 399
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/config.json",
+    "bytes": 813,
+    "compressed_bytes": 397
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 304,
+    "compressed_bytes": 206
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/best.pt",
+    "bytes": 1819569,
+    "compressed_bytes": 1674849
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/config.json",
+    "bytes": 815,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 332,
+    "compressed_bytes": 216
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 82203,
+    "compressed_bytes": 82218
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/history.csv",
+    "bytes": 669,
+    "compressed_bytes": 373
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 202
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2265,
+    "compressed_bytes": 1115
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2252,
+    "compressed_bytes": 1121
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/history.csv",
+    "bytes": 689,
+    "compressed_bytes": 379
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 82863,
+    "compressed_bytes": 82878
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/complete.json",
+    "bytes": 296,
+    "compressed_bytes": 203
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 337,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 334,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/config.json",
+    "bytes": 816,
+    "compressed_bytes": 402
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 83090,
+    "compressed_bytes": 83105
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 84944,
+    "compressed_bytes": 84959
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2262,
+    "compressed_bytes": 1120
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 206
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4414,
+    "compressed_bytes": 2185
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/config.json",
+    "bytes": 817,
+    "compressed_bytes": 402
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/history.csv",
+    "bytes": 1606,
+    "compressed_bytes": 817
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 207
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 306,
+    "compressed_bytes": 208
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 1631,
+    "compressed_bytes": 831
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 723537
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 330,
+    "compressed_bytes": 212
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 339,
+    "compressed_bytes": 215
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_42/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2171113
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/config.json",
+    "bytes": 812,
+    "compressed_bytes": 401
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 87313,
+    "compressed_bytes": 87328
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 207
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4409,
+    "compressed_bytes": 2169
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_123/experiments/I80_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2196420
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 84559,
+    "compressed_bytes": 84574
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/best.pt",
+    "bytes": 1819569,
+    "compressed_bytes": 1673750
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 725721
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/config.json",
+    "bytes": 821,
+    "compressed_bytes": 405
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726837
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/config.json",
+    "bytes": 821,
+    "compressed_bytes": 407
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2259,
+    "compressed_bytes": 1120
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/history.csv",
+    "bytes": 1632,
+    "compressed_bytes": 830
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 85737,
+    "compressed_bytes": 85752
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/history.csv",
+    "bytes": 1599,
+    "compressed_bytes": 811
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/complete.json",
+    "bytes": 305,
+    "compressed_bytes": 208
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2261,
+    "compressed_bytes": 1125
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/config.json",
+    "bytes": 816,
+    "compressed_bytes": 403
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 337,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/US101_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2203158
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2375129,
+    "compressed_bytes": 2159246
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/val_metrics_by_time.csv",
+    "bytes": 4405,
+    "compressed_bytes": 2185
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/val_summary.json",
+    "bytes": 339,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/US101_H3_F5/last.pt",
+    "bytes": 5474777,
+    "compressed_bytes": 5069666
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 1632,
+    "compressed_bytes": 832
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/learning_curve.png",
+    "bytes": 84258,
+    "compressed_bytes": 84273
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 335,
+    "compressed_bytes": 216
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2261,
+    "compressed_bytes": 1130
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/complete.json",
+    "bytes": 301,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/tuning/screen/C04/seed_42/experiments/I80_H3_F5/last.pt",
+    "bytes": 5474777,
+    "compressed_bytes": 5052348
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/learning_curve.png",
+    "bytes": 78329,
+    "compressed_bytes": 78344
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 204
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/val_metrics_by_time.csv",
+    "bytes": 2266,
+    "compressed_bytes": 1126
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2167132
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726489
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/history.csv",
+    "bytes": 1625,
+    "compressed_bytes": 829
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/learning_curve.png",
+    "bytes": 91333,
+    "compressed_bytes": 91348
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/complete.json",
+    "bytes": 297,
+    "compressed_bytes": 205
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/config.json",
+    "bytes": 816,
+    "compressed_bytes": 405
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/history.csv",
+    "bytes": 1625,
+    "compressed_bytes": 820
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/config.json",
+    "bytes": 821,
+    "compressed_bytes": 406
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/best.pt",
+    "bytes": 1819569,
+    "compressed_bytes": 1679981
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/history.csv",
+    "bytes": 1606,
+    "compressed_bytes": 817
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724619
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/val_summary.json",
+    "bytes": 332,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/US101_H3_F5/last.pt",
+    "bytes": 2375129,
+    "compressed_bytes": 2200495
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/I80_H3_F5/last.pt",
+    "bytes": 2375129,
+    "compressed_bytes": 2196041
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 5474777,
+    "compressed_bytes": 5072412
+  },
+  {
+    "path": "team5_v2/tuning/screen/C02/seed_42/experiments/US101_H3_F5/last.pt",
+    "bytes": 2375129,
+    "compressed_bytes": 2196541
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 722494
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724409
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/config.json",
+    "bytes": 812,
+    "compressed_bytes": 399
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 1819569,
+    "compressed_bytes": 1675560
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 725054
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/I80_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2207264
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/val_summary.json",
+    "bytes": 337,
+    "compressed_bytes": 214
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/last.pt",
+    "bytes": 5474777,
+    "compressed_bytes": 5074345
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/US101_H3_F5/best.pt",
+    "bytes": 1819569,
+    "compressed_bytes": 1679558
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 724135
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 722887
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_42/experiments/I80_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2202485
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/best.pt",
+    "bytes": 786289,
+    "compressed_bytes": 726012
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/US101_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2209966
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/US101_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2202837
+  },
+  {
+    "path": "team5_v2/tuning/screen/C03/seed_42/experiments/I80_H3_F5/last.pt",
+    "bytes": 2375129,
+    "compressed_bytes": 2200856
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2162575
+  },
+  {
+    "path": "team5_v2/tuning/refine/R01/seed_123/experiments/I80_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2201247
+  },
+  {
+    "path": "team5_v2/tuning/screen/C01/seed_42/experiments/I80_H3_F5/last.pt",
+    "bytes": 5474777,
+    "compressed_bytes": 5073114
+  },
+  {
+    "path": "team5_v2/tuning/refine/R03/seed_123/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2376153,
+    "compressed_bytes": 2169063
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/CitySim_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2160530
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/I80_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2195726
+  },
+  {
+    "path": "team5_v2/tuning/refine/R02/seed_42/experiments/US101_H3_F5/last.pt",
+    "bytes": 2376089,
+    "compressed_bytes": 2197195
+  }
+]
