@@ -11,5 +11,7 @@
   "sample_count_consistency": "passed",
   "original_04_cells_and_outputs_unchanged": true,
   "gpu_training_performed": false,
-  "report_modified": false
+  "report_modified": false,
+  "protocol_repeat_prepare_json_roundtrip": "passed",
+  "actual_protocol_change_rejected": "passed"
 }

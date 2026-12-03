@@ -36,7 +36,7 @@
     {
       "path": "notebooks/05_lstm_professor_feedback.ipynb",
       "source_filename": "PBL1_5조_교수피드백반영_추가실험.ipynb",
-      "sha256": "173001b71503124114a4fb6005a83b706cb18cd035ddd99c7fe245bb8bd7c1cc",
+      "sha256": "c5a99db653023e56fd7d957160c56ba50114bef5a244cf01a29a548144209e6f",
       "sha256_normalization": "LF line endings",
       "status": "실행용 추가 실험 코드;GPU학습 미실행;기존01의 완료결과 보존"
     }
