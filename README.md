@@ -4,13 +4,23 @@
 
 과제①의 기본 LSTM 8조건과 과제②의 Convolutional Social Pooling LSTM 12조건을 비교한 분석이다. 노트북의 실제 표·그림과 과제② 원본 결과 CSV를 근거로 보고서를 작성했다. 코드·저장 결과·보고서 빌드와 대용량 원본의 다운로드 경로를 함께 관리한다. 모델 학습과 보고서 빌드는 분리한다.
 
+## 팀 코드 통합과 교수님 피드백 반영
+
+- [과제① 교수님 피드백 추가 실험 코드](notebooks/05_lstm_professor_feedback.ipynb): 유닛128 고정, 미래3초에서 과거1~4초, 미래1초에서 과거1~6초, 에폭 상한50/100/300과patience5/10/30을 비교한다. 기본plan은 학습하지 않는다. 새GPU학습 결과는 아직 없다. 기존01의 완료 결과와 구분한다.
+- [과제② 팀 통합 코드](notebooks/04_csp_lstm_final_integrated.ipynb): 기존55에폭 코드·출력은 보존하고, 검증자료만 이용한 대표설정·유효예측점 가중평균·평가표본·행동라벨 지지도를 점검한다.
+- [구성원별 코드 대조와 채택 기록](results/team_code_integration_audit.json) · [코드 점검 결과](results/team_code_checks.json)
+
+교수님 피드백은 최형빈 보고서에 기록된 구두 전달 내용이다. 최형빈의 실제 NumPy 실험 원코드는 제공되지 않았으므로 결과 수치를 차용하지 않고 우리TensorFlow 구조로 새 실험을 구현했다. 동일 학습경로에서9가지 중단규칙을 재현하는 비교는 독립학습9회가 아니다. 과거7초와 양의 미래 구간은 현재7초 자료에서 동시에 확보할 수 없다.
+
+**이번 업데이트는 코드만 변경했다. 기존 보고서와 실험 결과 수치는 수정하지 않았다. 새 피드백 실험 결과는 실행 후 별도 검토한다.**
+
 ## 최종 제출 파일
 
 아래 코드와 보고서가 최종 수정본이다. 과제②의 최종 결과는 총 55에폭 실행 완료본을 따른다.
 
 | 구분 | 최종 파일 |
 |---|---|
-| 과제① 최종 분석 코드 | [실행 결과와 해석이 포함된 노트북](notebooks/01_lstm_trajectory_analysis.ipynb) |
+| 과제① 기존 완료 분석 코드 | [실행 결과와 해석이 포함된 노트북](notebooks/01_lstm_trajectory_analysis.ipynb) |
 | 과제② 최종 분석 코드 | [전처리부터 최종 55에폭까지 통합한 노트북](notebooks/04_csp_lstm_final_integrated.ipynb) |
 | 전체 연구보고서 | [Word](reports/integrated_report.docx) · [PDF](reports/integrated_report.pdf) |
 | 사용자 수정 요약 보고서 | [Word](reports/summary_report.docx) · [PDF](reports/summary_report.pdf) |

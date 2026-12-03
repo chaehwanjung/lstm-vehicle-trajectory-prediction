@@ -118,3 +118,14 @@ for cell in unified['cells']:
   budget=next(ast.literal_eval(x.value) for x in ast.walk(tree) if isinstance(x,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='FINAL_BUDGET' for t in x.targets))
   assert budget=={'pretrain_epochs':5,'main_epochs':50}
 print('PASS: integrated final notebook budget and retained actual outputs')
+
+# 교수님 피드백 추가 실험은 실행 전 계획이며 기존 결과를 대체하지 않는다.
+feedback=json.loads((R/'notebooks/05_lstm_professor_feedback.ipynb').read_text(encoding='utf-8'))
+assert all(not c.get('outputs') for c in feedback['cells'] if c['cell_type']=='code')
+source='\n'.join(''.join(c['source']) for c in feedback['cells'] if c['cell_type']=='code')
+assert "STAGE='plan'" in source
+assert 'l.LSTM(128)' in source
+assert 'test_opened.json' in source
+assert 'for history in [1,2,3,4]' in source
+assert 'for history in [1,2,3,4,5,6]' in source
+print('PASS: professor feedback notebook is an unexecuted, bounded additional experiment')

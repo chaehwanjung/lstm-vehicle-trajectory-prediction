@@ -1,0 +1,15 @@
+{
+  "pbl1_plan_without_training": "passed",
+  "units_128_all_conditions": true,
+  "window_bounds_and_same_anchor": "passed",
+  "split_6800_1200_2000": "passed",
+  "early_stop_replay": "passed",
+  "post_test_tuning_block": "passed",
+  "pbl2_review_all_cells": "passed",
+  "validation_only_selection": "passed",
+  "batch_weighting_and_zero_count": "passed",
+  "sample_count_consistency": "passed",
+  "original_04_cells_and_outputs_unchanged": true,
+  "gpu_training_performed": false,
+  "report_modified": false
+}

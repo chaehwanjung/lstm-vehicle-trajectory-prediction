@@ -1,0 +1,152 @@
+{
+  "sources": [
+    {
+      "author": "정채환",
+      "filename": "04_csp_lstm_final_integrated.ipynb",
+      "kind": "최종 통합 노트북",
+      "sha256": "d467321524ab9740c4f955c72fb0572bf74cd4d0eacc891ec19d640221157240"
+    },
+    {
+      "author": "진하영",
+      "filename": "PBL과제2_코드_5조_진하영.ipynb",
+      "kind": "실행 출력 없는 노트북",
+      "sha256": "b22bef39caef4e9419828b4f714286720586016f083d5b071ca2b96f172a4660"
+    },
+    {
+      "author": "전재현",
+      "filename": "PBL2_notebook.zip",
+      "kind": "실행 출력 포함12노트북 ZIP",
+      "sha256": "df446221cd6655e34a6d2f66ab89f86f2462a7b84c131b63d6f0784ccf7b112e"
+    },
+    {
+      "author": "최형빈",
+      "filename": "PBL_코드 (최형빈).pdf",
+      "kind": "CitySim 실습 코드PDF; 실험 NumPy 원코드 미제공",
+      "sha256": "8eda7b1417820a30a7cc5885ddb034c7a712487d1c552d5fbc033a048c588069"
+    }
+  ],
+  "adopted": [
+    {
+      "origin": "정채환",
+      "item": "공통 데이터·분할·탐색·최종55에폭·시험분리·checkpoint 재개"
+    },
+    {
+      "origin": "전재현",
+      "item": "검증최저 모델 평가와 같은 미래 시점 비교의 명시적 설명; 기존 통합코드의 해당 구현 유지"
+    },
+    {
+      "origin": "진하영",
+      "item": "CitySim 진입1/6/8/10·진출5/7/9/11 점검; 기존 통합코드의 수정 매핑 유지"
+    },
+    {
+      "origin": "최형빈 보고서의 구두 피드백",
+      "item": "유닛128 고정·관측길이 확대·epoch/patience 비교를 새 과제① 코드로 구현; 결과수치 미차용"
+    }
+  ],
+  "not_adopted": [
+    "최형빈의 미제공 NumPy 학습·수치미분 코드와 보고서 수치",
+    "실습PDF의 미정의 함수·미완성 decode·정답 행동 조건 시험 추론",
+    "CitySim 과거 진입 매핑11/9/7/5",
+    "사람별 시험결과를 합친 단일 성능표"
+  ],
+  "new_training_performed": false,
+  "report_modified": false,
+  "jaehyun_notebook_checks": [
+    {
+      "filename": "PBL2_CS_R1P3_E55.ipynb",
+      "code_cells": 27,
+      "output_cells": 10,
+      "error_outputs": 0,
+      "old_citysim_mapping": true
+    },
+    {
+      "filename": "PBL2_CS_R1P5_E55.ipynb",
+      "code_cells": 27,
+      "output_cells": 10,
+      "error_outputs": 0,
+      "old_citysim_mapping": true
+    },
+    {
+      "filename": "PBL2_CS_R3P3_E55.ipynb",
+      "code_cells": 27,
+      "output_cells": 10,
+      "error_outputs": 0,
+      "old_citysim_mapping": true
+    },
+    {
+      "filename": "PBL2_CS_R3P5_E55.ipynb",
+      "code_cells": 27,
+      "output_cells": 10,
+      "error_outputs": 0,
+      "old_citysim_mapping": true
+    },
+    {
+      "filename": "PBL2_I80_R1P3_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    },
+    {
+      "filename": "PBL2_I80_R1P5_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    },
+    {
+      "filename": "PBL2_I80_R3P3_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    },
+    {
+      "filename": "PBL2_I80_R3P5_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    },
+    {
+      "filename": "PBL2_US101_R1P3_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    },
+    {
+      "filename": "PBL2_US101_R1P5_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    },
+    {
+      "filename": "PBL2_US101_R3P3_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    },
+    {
+      "filename": "PBL2_US101_R3P5_E55.ipynb",
+      "code_cells": 25,
+      "output_cells": 13,
+      "error_outputs": 0,
+      "old_citysim_mapping": false
+    }
+  ],
+  "hayoung_notebook_checks": {
+    "code_cells": 18,
+    "output_cells": 0,
+    "corrected_entry_mapping": false
+  },
+  "hyungbin_pdf_limitations": [
+    "Results 항목이 안내문 상태",
+    "보고서의 NumPy 실험과 다른 PyTorch 실습 구조",
+    "lane_type_of·lane_type_arr 등 정의 누락",
+    "decode가 출력층 self.op을 적용하지 않음",
+    "시험 forward가 정답 lat_enc·lon_enc를 이어붙이는 형태;6모드 분기 누락"
+  ]
+}
