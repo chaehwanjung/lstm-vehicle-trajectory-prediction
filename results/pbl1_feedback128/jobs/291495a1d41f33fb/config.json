@@ -1,0 +1,12 @@
+{
+  "history": 4,
+  "future": 2,
+  "anchor": 40,
+  "dropout": 0.01,
+  "units": 128,
+  "seed": 42,
+  "budget": {
+    "max_epochs": 300,
+    "patience": 30
+  }
+}

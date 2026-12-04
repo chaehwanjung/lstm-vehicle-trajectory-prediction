@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "3a9932c95719b6ef1ae6b36e42de8255450f2da8f3bd9b14f88665496f0b3325",
+  "archive_files": 61,
+  "split_counts": {
+    "train": 6800,
+    "val": 1200,
+    "test": 2000
+  },
+  "unique_completed_models": 10,
+  "budget_training_runs": 1,
+  "budget_virtual_conditions": 9,
+  "history_conditions": 4,
+  "final_conditions": 8,
+  "checkpoint_metadata_and_histories": "passed",
+  "selected_models_match_validation": "passed",
+  "budget_replay_from_original_log": "passed",
+  "test_table_config_and_epochs": "passed",
+  "test_prediction_recomputed": false,
+  "reason": "본 점검은 원본 설정·CSV·학습로그·모델구조 대조이며 TensorFlow 재추론은 수행하지 않음",
+  "long_history_completed": false,
+  "cv_better_than_lstm_conditions": 8,
+  "reports_modified": false,
+  "notebook_source_functions_match": true,
+  "notebook_final_output_matches_archive": true,
+  "uploaded_notebook_sha256": "6d5ac987203d27769ba3003c6c6fd6a32c60846acc7a96455fe0d2297e232de7"
+}

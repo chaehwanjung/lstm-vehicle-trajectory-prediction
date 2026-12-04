@@ -6,13 +6,13 @@
 
 ## 팀 코드 통합과 교수님 피드백 반영
 
-- [과제① 교수님 피드백 추가 실험 코드](notebooks/05_lstm_professor_feedback.ipynb): 유닛128 고정, 미래3초에서 과거1~4초, 미래1초에서 과거1~6초, 에폭 상한50/100/300과patience5/10/30을 비교한다. 기본plan은 학습하지 않는다. 새GPU학습 결과는 아직 없다. 기존01의 완료 결과와 구분한다.
+- [과제① 교수님 피드백 추가 실험 코드](notebooks/05_lstm_professor_feedback.ipynb): 유닛128 고정, 미래3초에서 과거1~4초, 미래1초에서 과거1~6초, 에폭 상한50/100/300과patience5/10/30을 비교한다. 학습 예산·history·최종8조건 시험평가를 완료한 실제 출력 포함본이다. 기본report는 저장 결과를 읽는다. 선택long_history는 미실행이며 기존01과는 다른 추가실험이다.
 - [과제② 팀 통합 코드](notebooks/04_csp_lstm_final_integrated.ipynb): 기존55에폭 코드·출력은 보존하고, 검증자료만 이용한 대표설정·유효예측점 가중평균·평가표본·행동라벨 지지도를 점검한다.
 - [구성원별 코드 대조와 채택 기록](results/team_code_integration_audit.json) · [코드 점검 결과](results/team_code_checks.json)
 
 교수님 피드백은 최형빈 보고서에 기록된 구두 전달 내용이다. 최형빈의 실제 NumPy 실험 원코드는 제공되지 않았으므로 결과 수치를 차용하지 않고 우리TensorFlow 구조로 새 실험을 구현했다. 동일 학습경로에서9가지 중단규칙을 재현하는 비교는 독립학습9회가 아니다. 과거7초와 양의 미래 구간은 현재7초 자료에서 동시에 확보할 수 없다.
 
-**이번 업데이트는 코드만 변경했다. 기존 보고서와 실험 결과 수치는 수정하지 않았다. 새 피드백 실험 결과는 실행 후 별도 검토한다.**
+**이번 업데이트는 코드만 변경했다. 기존 보고서와 실험 결과 수치는 수정하지 않았다. 과제① 피드백 실험의 원본CSV·로그와 실제 실행 노트북을 대조했다. 기존 보고서는 아직 갱신하지 않았다.**
 
 ## 최종 제출 파일
 
@@ -115,3 +115,11 @@ Windows 로컬은 Word에서 PDF로 내보낼 수 있다. Linux의 PDF 변환에
 
 
 최신 편집본: 전체 연구보고서 27쪽, 요약 보고서 3쪽(본문 2쪽·참고문헌 1쪽). 요약 보고서는 사용자 최종 수정본을 그대로 PDF로 변환했다.
+
+## 과제① 교수님 피드백 실험 완료
+
+[실제 완료 노트북05](notebooks/05_lstm_professor_feedback.ipynb) · [원본 시험표](results/pbl1_feedback128/final_test_results.csv) · [ZIP·노트북 대조기록](results/pbl1_feedback128/verified_evidence.json)
+
+최대300·patience30을 검증으로 선택했다. 미래3초의 과거1~4초 비교에서2초가 가장 낮은 검증MSE였고, 최종8조건은dropout0.01이0.2보다 대응4쌍 모두 낮은 시험오차였다. Ego 구간성분RMSE는8조건 모두 일정속도보다 높아 단순기준 대비 이득을 확보하지 못했다. 좌표 원단위는m로단정하지 않는다. long_history는 미실행이다. **보고서는 사용자의 보류 지시에 따라 그대로 유지했다.**
+
+[과제① 피드백 실행 ZIP 전체 다운로드](https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/download/team5-pbl1-feedback-20261204/PBL1_Team5_feedback128_results.zip) · [파일 크기·해시·보관내용](data/pbl1_feedback_archive.json)

@@ -1,0 +1,9 @@
+{
+  "release_tag": "team5-pbl1-feedback-20261204",
+  "name": "PBL1_Team5_feedback128_results.zip",
+  "bytes": 26296795,
+  "sha256": "3a9932c95719b6ef1ae6b36e42de8255450f2da8f3bd9b14f88665496f0b3325",
+  "download_url": "https://github.com/chaehwanjung/lstm-vehicle-trajectory-prediction/releases/download/team5-pbl1-feedback-20261204/PBL1_Team5_feedback128_results.zip",
+  "contents": "실제10모델 best.keras·학습로그·9개예산별가중치·분할·설정·결과CSV",
+  "not_included": "원본pickle·실행노트북은ZIP외별도파일;long_history결과없음"
+}

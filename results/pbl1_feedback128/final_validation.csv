@@ -1,0 +1,9 @@
+﻿history,future,anchor,dropout,units,seed,budget,group,job,directory,best_epoch,val_mse,completed_epochs
+2,2,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",final,H2_F2_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/6e2b9a56adeb0c5d,147,0.0563407838344574,177
+2,2,40,0.2,128,42,"{'max_epochs': 300, 'patience': 30}",final,H2_F2_A40_D0.2,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/fa0c5fb60c3896b3,125,0.12752901017665863,155
+2,3,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",history,H2_F3_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/b57d703cce8a55cc,172,0.07684420794248581,202
+2,3,40,0.2,128,42,"{'max_epochs': 300, 'patience': 30}",final,H2_F3_A40_D0.2,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/eba6b10a8084c1ef,126,0.1405680924654007,156
+4,2,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",final,H4_F2_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/291495a1d41f33fb,126,0.057341568171978,156
+4,2,40,0.2,128,42,"{'max_epochs': 300, 'patience': 30}",final,H4_F2_A40_D0.2,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/897f75f744b2cda0,109,0.12949921190738678,139
+4,3,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",history,H4_F3_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/0d66ba7c2c914dd3,114,0.07729886472225189,144
+4,3,40,0.2,128,42,"{'max_epochs': 300, 'patience': 30}",final,H4_F3_A40_D0.2,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/e99b2ae3777c2b2f,161,0.13787436485290527,191

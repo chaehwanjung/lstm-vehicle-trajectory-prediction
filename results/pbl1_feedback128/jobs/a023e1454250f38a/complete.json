@@ -1,0 +1,18 @@
+{
+  "history": 3,
+  "future": 3,
+  "anchor": 40,
+  "dropout": 0.01,
+  "units": 128,
+  "seed": 42,
+  "budget": {
+    "max_epochs": 300,
+    "patience": 30
+  },
+  "group": "history",
+  "job": "H3_F3_A40_D0.01",
+  "directory": "/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/a023e1454250f38a",
+  "best_epoch": 79,
+  "val_mse": 0.08088812232017517,
+  "completed_epochs": 109
+}

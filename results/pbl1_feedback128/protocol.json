@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "units": 128,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "budgets": [
+    [
+      50,
+      5
+    ],
+    [
+      50,
+      10
+    ],
+    [
+      50,
+      30
+    ],
+    [
+      100,
+      5
+    ],
+    [
+      100,
+      10
+    ],
+    [
+      100,
+      30
+    ],
+    [
+      300,
+      5
+    ],
+    [
+      300,
+      10
+    ],
+    [
+      300,
+      30
+    ]
+  ],
+  "history_anchors": {
+    "F3": 40,
+    "F1": 60
+  },
+  "split_counts": {
+    "train": 6800,
+    "val": 1200,
+    "test": 2000
+  },
+  "ego_overlap": {
+    "train_val": 704,
+    "train_test": 930
+  },
+  "test_is_new_independent": false,
+  "feedback_source": "최형빈 보고서에 기록된 구두 피드백; 교수님 원문 미확보"
+}

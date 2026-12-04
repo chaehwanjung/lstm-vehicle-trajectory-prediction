@@ -119,13 +119,27 @@ for cell in unified['cells']:
   assert budget=={'pretrain_epochs':5,'main_epochs':50}
 print('PASS: integrated final notebook budget and retained actual outputs')
 
-# 교수님 피드백 추가 실험은 실행 전 계획이며 기존 결과를 대체하지 않는다.
+# 실제 완료 피드백 실험: 기존 기준보고서를 자동 변경하지 않는다.
 feedback=json.loads((R/'notebooks/05_lstm_professor_feedback.ipynb').read_text(encoding='utf-8'))
-assert all(not c.get('outputs') for c in feedback['cells'] if c['cell_type']=='code')
+assert any(c.get('outputs') for c in feedback['cells'] if c['cell_type']=='code')
 source='\n'.join(''.join(c['source']) for c in feedback['cells'] if c['cell_type']=='code')
-assert "STAGE='plan'" in source
+assert any(isinstance(node,ast.Assign) and any(isinstance(t,ast.Name) and t.id=='STAGE' for t in node.targets) and isinstance(node.value,ast.Constant) and node.value.value=='report' for node in ast.walk(ast.parse(source)))
 assert 'l.LSTM(128)' in source
 assert 'test_opened.json' in source
 assert 'for history in [1,2,3,4]' in source
 assert 'for history in [1,2,3,4,5,6]' in source
-print('PASS: professor feedback notebook is an unexecuted, bounded additional experiment')
+print('PASS: completed professor feedback experiment and preserved saved outputs')
+
+fb=R/'results/pbl1_feedback128'
+ft=rows(fb/'final_test_results.csv')
+assert len(ft)==8
+assert sum(float(x['ego_component_rmse'])<float(x['cv_ego_component_rmse']) for x in ft)==0
+assert len(rows(fb/'history_validation.csv'))==4
+assert len(rows(fb/'budget/budget_comparison.csv'))==9
+assert json.loads((fb/'selected_budget.json').read_text(encoding='utf-8'))['max_epochs']==300
+for done in (fb/'jobs').glob('*/complete.json'):
+ info=json.loads(done.read_text(encoding='utf-8'));log=rows(done.parent/'training_log.csv')
+ best=min(range(len(log)),key=lambda i:float(log[i]['val_loss']))
+ assert len(log)==info['completed_epochs'] and best+1==info['best_epoch']
+ assert math.isclose(float(log[best]['val_loss']),info['val_mse'],rel_tol=1e-12)
+print('PASS: feedback8 test conditions,4 history conditions and original learning logs')

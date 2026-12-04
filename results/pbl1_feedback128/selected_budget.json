@@ -1,0 +1,6 @@
+{
+  "max_epochs": 300,
+  "patience": 30,
+  "selection": "H4/F3 검증 MSE 최저; 동률은 적은 실행 에폭·상한·patience 순",
+  "independent_training_runs": 1
+}

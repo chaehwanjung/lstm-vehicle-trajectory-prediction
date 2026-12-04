@@ -1,0 +1,5 @@
+﻿history,future,anchor,dropout,units,seed,budget,group,job,directory,best_epoch,val_mse,completed_epochs
+1,3,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",history,H1_F3_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/6a29933d0bbd5059,72,0.07813017070293427,102
+2,3,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",history,H2_F3_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/b57d703cce8a55cc,172,0.07684420794248581,202
+3,3,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",history,H3_F3_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/a023e1454250f38a,79,0.08088812232017517,109
+4,3,40,0.01,128,42,"{'max_epochs': 300, 'patience': 30}",history,H4_F3_A40_D0.01,/content/drive/MyDrive/PBL1_results/team5_feedback_128_v1/jobs/0d66ba7c2c914dd3,114,0.07729886472225189,144

@@ -3,12 +3,12 @@
   "counts": {
     "notebooks": 5,
     "src": 2,
-    "results": 110,
+    "results": 153,
     "assets": 98,
     "reports": 8,
     "report_source": 7,
     "docs": 5,
-    "data": 3
+    "data": 4
   },
   "files": [
     {
@@ -33,8 +33,8 @@
     },
     {
       "path": "notebooks/05_lstm_professor_feedback.ipynb",
-      "bytes": 22175,
-      "sha256": "e09bcc432021f7445b51ebd65f5281d8f765f3b4dd70995b9d8cf37a4a530203"
+      "bytes": 31566,
+      "sha256": "ab0a91f15cb293f00a6dfe2496dea8063593aba2dc9af2c2c882a93cbd9dd9c3"
     },
     {
       "path": "src/csp_lstm.py",
@@ -48,8 +48,8 @@
     },
     {
       "path": "results/final_files.json",
-      "bytes": 2002,
-      "sha256": "63999ccd225dc5fa590cd715fd961bd489862aa346243daff78d637ae39f6e88"
+      "bytes": 1993,
+      "sha256": "52b69713b9db08df0633eb86d263bde13b1afedfdf9299dae023ab01cb08d463"
     },
     {
       "path": "results/interpretation_integrity.json",
@@ -65,6 +65,221 @@
       "path": "results/numerical_settings_rationale.csv",
       "bytes": 13476,
       "sha256": "5af8c77d1f6896511cf667fb524d297b0a2cd4f9e4719577be60cdf8c764c1e5"
+    },
+    {
+      "path": "results/pbl1_feedback128/budget/budget_comparison.csv",
+      "bytes": 347,
+      "sha256": "e8a5c4b927620448bf97be567f14e6e126add8ac583880e65c367ac9e625c83c"
+    },
+    {
+      "path": "results/pbl1_feedback128/budget/complete.json",
+      "bytes": 75,
+      "sha256": "380eb9dac8056f933aab68dd9a75c76a151d58b001511cff6f87e7ba53bd08d1"
+    },
+    {
+      "path": "results/pbl1_feedback128/budget/training_log.csv",
+      "bytes": 7648,
+      "sha256": "934551e7fa7e468aaca6dcdd5173d127db3e29197a86138c9f889ac05df00f5a"
+    },
+    {
+      "path": "results/pbl1_feedback128/experiment_plan.csv",
+      "bytes": 834,
+      "sha256": "32e762e7b2283086fb7908c0071161f1a1f941e752e0db3f8b6db2f334480e58"
+    },
+    {
+      "path": "results/pbl1_feedback128/final_test_results.csv",
+      "bytes": 2691,
+      "sha256": "1bbc62c8e1f559829538301d255ff82e15b514f9bb12876c593b5c38f010aa90"
+    },
+    {
+      "path": "results/pbl1_feedback128/final_validation.csv",
+      "bytes": 1595,
+      "sha256": "ed7736eedce5d4d79a0bccb9e3c0f48446fadc12fb0d23353bb5e24302629761"
+    },
+    {
+      "path": "results/pbl1_feedback128/history_validation.csv",
+      "bytes": 861,
+      "sha256": "f69b8e7638640a213d2f15cb0b7120d0044d488f7005341fff0023897270628b"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/0d66ba7c2c914dd3/complete.json",
+      "bytes": 389,
+      "sha256": "2c959052f862ff9c60ea972f18a6abf696c3b4107e80ed4c0821fc3a164102fd"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/0d66ba7c2c914dd3/config.json",
+      "bytes": 159,
+      "sha256": "2d0ba15b3d92932d248450950bbe824e11ff86d8e68647703d534ec036ea013d"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/0d66ba7c2c914dd3/training_log.csv",
+      "bytes": 6349,
+      "sha256": "8ef17583ad7f1567395b8b23fa34cd05ae6fb00c19be8bd7f1c92d2a58225022"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/291495a1d41f33fb/complete.json",
+      "bytes": 385,
+      "sha256": "6545e59f068b9a1a28789944732fbc18855fe224b717033530a7f0efeabd4d2e"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/291495a1d41f33fb/config.json",
+      "bytes": 159,
+      "sha256": "0a9efeb1ce1f18419b9962a88c265b3bb54569007ca03fd16dd2c6cdb6ab5c69"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/291495a1d41f33fb/training_log.csv",
+      "bytes": 6891,
+      "sha256": "ff4839e8ce1805af8c02b0257d3ec6ab937fec25537f2edf45978971a51d8253"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/6a29933d0bbd5059/complete.json",
+      "bytes": 388,
+      "sha256": "99d255142ca276a5763eff63dbd440f293ee6faecc213f2c44f21a4492261557"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/6a29933d0bbd5059/config.json",
+      "bytes": 159,
+      "sha256": "d2b8ae69095472edb7c830b9a0f03e88ab623461edf05602a0fbdf386512ead2"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/6a29933d0bbd5059/training_log.csv",
+      "bytes": 4460,
+      "sha256": "f73a03fe40aa0c6cda1a15639fdbd06ab6cd4e8eff271765154f5428c794ae5d"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/6e2b9a56adeb0c5d/complete.json",
+      "bytes": 386,
+      "sha256": "442f4c14520dc7b2f5b47d32fe727939cf5f10b3bc59faf82760dc2ed941c36f"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/6e2b9a56adeb0c5d/config.json",
+      "bytes": 159,
+      "sha256": "dbd7db003359b262c5c73cecf95d473ba1ac3dc440c0c529fd5dea368fcc6cd4"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/6e2b9a56adeb0c5d/training_log.csv",
+      "bytes": 7881,
+      "sha256": "e08ee5a210da189b9fc7a9af5f9bbff07508f6c15fb31017d554370cf6314cdb"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/897f75f744b2cda0/complete.json",
+      "bytes": 385,
+      "sha256": "00a57b603b52b4b6ccd88e0517881928ab7a8ce38adba8f2ec1dd453c8b4a461"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/897f75f744b2cda0/config.json",
+      "bytes": 158,
+      "sha256": "37af343ce06351e3b1078ad49f764f2e86e1f600bf09921e9b99a8e9865222b9"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/897f75f744b2cda0/training_log.csv",
+      "bytes": 6040,
+      "sha256": "f0e027c8f483f4b5d432c1386d8fb209e1a5c90b788a4b6b1d8191c8aff83cda"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/a023e1454250f38a/complete.json",
+      "bytes": 388,
+      "sha256": "48a9a1892ad90359084ac7f52d3bdf4fc8fa1d6556c778fe9d334ef5152492be"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/a023e1454250f38a/config.json",
+      "bytes": 159,
+      "sha256": "ce6f087bf7c134accaf51b237969e2d9679244981a62e07a1db11626ba0a3272"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/a023e1454250f38a/training_log.csv",
+      "bytes": 4780,
+      "sha256": "73574881f992717af182bc4a8596e18d9be60b0fe62b7bc3f71fc6f6f96eb4ea"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/b57d703cce8a55cc/complete.json",
+      "bytes": 389,
+      "sha256": "dbe31283c97a84854890665d991e322896cdb31e8e58accb8920289c94c118d6"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/b57d703cce8a55cc/config.json",
+      "bytes": 159,
+      "sha256": "c772a1a3674b38e6ff6e06b35fd5de137f886c5bf466fabe15da71e3e37e4afd"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/b57d703cce8a55cc/training_log.csv",
+      "bytes": 8967,
+      "sha256": "bc8cb65fe18fb578de558a8bb34f0b969b23e816a241a87241c8fac086011112"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/e99b2ae3777c2b2f/complete.json",
+      "bytes": 385,
+      "sha256": "437cdc67d372f3b2285c68e28034c01b87d833b4d44c9145480d29ced8fa7e82"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/e99b2ae3777c2b2f/config.json",
+      "bytes": 158,
+      "sha256": "6f96b4ef12de6f35737ae5ce5c06132cde2a890b7fcb9e7e1f678e960929884f"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/e99b2ae3777c2b2f/training_log.csv",
+      "bytes": 8364,
+      "sha256": "870f04c07d4a30ddb323139e75306c9510bdb8b9a5b73daa819ace027eaa6762"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/eba6b10a8084c1ef/complete.json",
+      "bytes": 384,
+      "sha256": "107b1471f9e39ca6acfdbca2ea5833b08e64f982b2ff1d88fc729e25d0e84f18"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/eba6b10a8084c1ef/config.json",
+      "bytes": 158,
+      "sha256": "931eca0f4fca63c30ccfc9cbd09ecd3e61d060c65e02d2197c204557831b00f0"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/eba6b10a8084c1ef/training_log.csv",
+      "bytes": 6803,
+      "sha256": "99ae8976ca1c210ff13fcd88ec4147cbf19812a2c7e4a5b934883878a7c9bf49"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/fa0c5fb60c3896b3/complete.json",
+      "bytes": 385,
+      "sha256": "f633b3d72aafc5ead7dd2907ea7af6f8db59637203e8bfae31587715dd376f03"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/fa0c5fb60c3896b3/config.json",
+      "bytes": 158,
+      "sha256": "4816bb5981cc1cb3311c1e37c8ddccd8108fb75ddc099f4e9c680594b5f0051f"
+    },
+    {
+      "path": "results/pbl1_feedback128/jobs/fa0c5fb60c3896b3/training_log.csv",
+      "bytes": 6733,
+      "sha256": "816930b0cf39c5147907e79544c976a159f9b9abf45d4862f1c5e0959e4917b1"
+    },
+    {
+      "path": "results/pbl1_feedback128/protocol.json",
+      "bytes": 750,
+      "sha256": "76e0447199113cb56533367dd95a8e2f87553870550d0ae59d126aa0d1963c8c"
+    },
+    {
+      "path": "results/pbl1_feedback128/selected_budget.json",
+      "bytes": 171,
+      "sha256": "d3d41c23153c1f0a099dcf7115ecb0ed8f842c254ea5d3d0475d8de3c1b84be1"
+    },
+    {
+      "path": "results/pbl1_feedback128/selection_locked.json",
+      "bytes": 987,
+      "sha256": "860c00d0c748d14fdb735f4c9980bbb226d5e622eff4cb9cf6745312839988e4"
+    },
+    {
+      "path": "results/pbl1_feedback128/split_indices.npz",
+      "bytes": 80742,
+      "sha256": "2c642939b494f1bd9976e7f4ec79c7b34a0131d22a11fd5f40616ed538b866da"
+    },
+    {
+      "path": "results/pbl1_feedback128/test_opened.json",
+      "bytes": 93,
+      "sha256": "a78b2c0678a56eea7f772cf3655e2b985fa54459fe364add0c333c123d045020"
+    },
+    {
+      "path": "results/pbl1_feedback128/verified_evidence.json",
+      "bytes": 1017,
+      "sha256": "59a2bbc8a3628ea4511f2c2ee3dbcad5c0070f4f116eba2b56370a3cda0fac2c"
     },
     {
       "path": "results/pbl2/data_candidates_1.csv",
@@ -1190,6 +1405,11 @@
       "path": "data/archive_manifest.json",
       "bytes": 2781,
       "sha256": "4f02aaeccc5ba297cf487bcddcf22c6016a2d0e8c09958bb3ff17cbea0fc8679"
+    },
+    {
+      "path": "data/pbl1_feedback_archive.json",
+      "bytes": 583,
+      "sha256": "c65161bc265844431fcb65b25d0b435cb4215fe4b7a4f8cefa15848e94c368c4"
     },
     {
       "path": "data/pbl2_results_archive_index.json",
