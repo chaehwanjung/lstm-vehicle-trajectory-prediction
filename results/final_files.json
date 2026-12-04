@@ -39,6 +39,13 @@
       "sha256": "3904d917d973d98ef98381e07cd7b7dadd68822b90b4bd01b50ef891aa145bc5",
       "sha256_normalization": "LF line endings",
       "status": "학습예산·history·최종8조건 시험평가 완료;long_history 미실행"
+    },
+    {
+      "path": "notebooks/06_csp_lstm_team_joint_experiments.ipynb",
+      "source_filename": "PBL2_5조_팀공동실험_최종실행.ipynb",
+      "sha256": "89f15360e4da43ecc6155933b4611c49b38fdc7c72320dec567bff13ddd19afa",
+      "sha256_normalization": "LF line endings",
+      "status": "조원아이디어결합실제추가학습코드;아직새실험미실행;기존04는완료결과보존용"
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "syntax": "passed",
+  "default_plan_no_drive_no_training": "passed",
+  "full_no_social_equal_parameters": 194954,
+  "no_social_neighbor_invariance": "passed",
+  "six_modes_and_map_shapes": "passed",
+  "finite_nll_and_backward": "passed",
+  "synthetic_cpu_train_validate_test_both_variants": "passed",
+  "checkpoint_reuse_and_resume": "passed",
+  "identical_case_metadata": "passed",
+  "course_metric_definition": "passed",
+  "production_budget_5_plus_50": "passed",
+  "post_test_tuning_block": "passed",
+  "new_real_data_training_performed": false,
+  "reports_modified": false,
+  "synthetic_24_condition_analysis": "passed",
+  "same_time_future_pairs": 36,
+  "same_time_history_pairs": 48,
+  "directional_and_scenario_tables": "passed",
+  "learning_curve_files": 24,
+  "export_without_weights": "passed"
+}

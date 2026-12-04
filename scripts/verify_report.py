@@ -143,3 +143,17 @@ for done in (fb/'jobs').glob('*/complete.json'):
  assert len(log)==info['completed_epochs'] and best+1==info['best_epoch']
  assert math.isclose(float(log[best]['val_loss']),info['val_mse'],rel_tol=1e-12)
 print('PASS: feedback8 test conditions,4 history conditions and original learning logs')
+
+# 실제추가학습용팀공동노트북06은기존완료결과와구분해미실행상태로보존한다.
+joint=json.loads((R/'notebooks/06_csp_lstm_team_joint_experiments.ipynb').read_text(encoding='utf-8'))
+assert all(not c.get('outputs') for c in joint['cells'] if c['cell_type']=='code')
+joint_source='\n'.join(''.join(c['source']) for c in joint['cells'] if c['cell_type']=='code')
+assert "STAGE='plan'" in joint_source
+assert "'main_epochs':50" in joint_source
+assert "'regularization_dropouts':[0.,.1,.3]" in joint_source
+assert "'regularization_seeds':[42,123]" in joint_source
+assert 'class TeamSocialPoolingLSTM' in joint_source
+assert "variant=='no_social'" in joint_source or "variant=='full'" in joint_source
+assert 'select_map(modes,lp,lop)' in joint_source
+assert 'same_time_history.csv' in joint_source
+print('PASS: joint experiment notebook separates new dropout and matched social ablation from old results')

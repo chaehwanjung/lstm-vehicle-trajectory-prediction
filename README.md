@@ -4,6 +4,19 @@
 
 과제①의 기본 LSTM 8조건과 과제②의 Convolutional Social Pooling LSTM 12조건을 비교한 분석이다. 노트북의 실제 표·그림과 과제② 원본 결과 CSV를 근거로 보고서를 작성했다. 코드·저장 결과·보고서 빌드와 대용량 원본의 다운로드 경로를 함께 관리한다. 모델 학습과 보고서 빌드는 분리한다.
 
+## 과제② 조원 아이디어 결합 추가 실험 코드
+
+**새 실험을 수행할 파일은 [노트북06](notebooks/06_csp_lstm_team_joint_experiments.ipynb)이다.** 기존04의 결과 조회·점검과 구분한다.
+
+- 공통 전처리·분할을 team5_v2에서 읽고 새 team5_joint_v1에 저장한다. 기존25/55에폭 결과는 덮어쓰지 않는다.
+- 과적합 대응은50에폭미만재학습이아니라 사전5＋본50을유지한Dropout0/0.1/0.3의3자료×2seed검증비교18조건이다.
+- 선정Dropout으로full12조건과주변관측만제거한12조건을같은구조·예산에서짝지어학습한다.선정trial3개를동일fingerprint확인후재사용하므로총42조건기록·중복제외39회새학습이다.
+- 검증으로대표설정을고정한후시험평가한다.동일시점·진행방향·정지·차로변화·속도변화별오차,일정속도비교와학습곡선을생성한다.
+- 기본plan은학습·Drive변경을하지않는다. audit→regularization→lock→train→validate→test→analyze→export순서이며실제학습에GPU가필요하다.
+- **작은가상자료로모델·학습·평가·재개·전체분석을점검했지만실제교통데이터새학습은아직수행하지않았다. 성능개선을주장하지않으며보고서는변경하지않았다.**
+
+[코드점검기록](results/pbl2_joint_code_checks.json) · [공동실험함수소스](src/csp_lstm_joint.py)
+
 ## 팀 코드 통합과 교수님 피드백 반영
 
 - [과제① 교수님 피드백 추가 실험 코드](notebooks/05_lstm_professor_feedback.ipynb): 유닛128 고정, 미래3초에서 과거1~4초, 미래1초에서 과거1~6초, 에폭 상한50/100/300과patience5/10/30을 비교한다. 학습 예산·history·최종8조건 시험평가를 완료한 실제 출력 포함본이다. 기본report는 저장 결과를 읽는다. 선택long_history는 미실행이며 기존01과는 다른 추가실험이다.
@@ -21,7 +34,8 @@
 | 구분 | 최종 파일 |
 |---|---|
 | 과제① 기존 완료 분석 코드 | [실행 결과와 해석이 포함된 노트북](notebooks/01_lstm_trajectory_analysis.ipynb) |
-| 과제② 최종 분석 코드 | [전처리부터 최종 55에폭까지 통합한 노트북](notebooks/04_csp_lstm_final_integrated.ipynb) |
+| 과제② 팀 공동 추가실험 코드 | [Dropout·주변정보 유무·상황별 분석 실행 노트북06](notebooks/06_csp_lstm_team_joint_experiments.ipynb) |
+| 과제② 기존55에폭 결과 보존 | [기존 완료 결과 확인 노트북04](notebooks/04_csp_lstm_final_integrated.ipynb) |
 | 전체 연구보고서 | [Word](reports/integrated_report.docx) · [PDF](reports/integrated_report.pdf) |
 | 사용자 수정 요약 보고서 | [Word](reports/summary_report.docx) · [PDF](reports/summary_report.pdf) |
 
